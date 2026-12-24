@@ -203,7 +203,8 @@ select { font: inherit; color: var(--text); background: var(--surface); border: 
 .swatch { display: inline-block; width: 11px; height: 11px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px var(--line); flex: none; }
 .swatch.lib { background: var(--t-club); }
 .swatch.shop { background: var(--t-author); margin-left: 8px; }
-.place-item .swatch.shop { margin-left: 0; }
+.swatch.other { background: var(--t-poetry); margin-left: 8px; }
+.place-item .swatch.shop, .place-item .swatch.other { margin-left: 0; }
 .popup { font: 14px/1.4 var(--sans); }
 .popup strong { font-size: 15px; }
 .popup-links { margin-top: 6px; }

@@ -442,6 +442,188 @@ window.TR_VENUES = [
   "notes": "New; children's; story times",
   "lat": 35.9749,
   "lon": -78.50951
+ },
+ {
+  "name": "Barnes & Noble (Brier Creek Commons)",
+  "category": "Bookstore",
+  "kind": "Chain bookstore",
+  "system": "Barnes & Noble",
+  "town": "Raleigh",
+  "county": "Wake",
+  "address": "8431 Brier Creek Parkway, Raleigh, NC 27617",
+  "website": "https://stores.barnesandnoble.com/store/2171",
+  "notes": "",
+  "lat": 35.90722,
+  "lon": -78.78568
+ },
+ {
+  "name": "Barnes & Noble (Crabtree Mall)",
+  "category": "Bookstore",
+  "kind": "Chain bookstore",
+  "system": "Barnes & Noble",
+  "town": "Raleigh",
+  "county": "Wake",
+  "address": "4325 Glenwood Ave, Raleigh, NC 27612",
+  "website": "https://stores.barnesandnoble.com/store/1990",
+  "notes": "",
+  "lat": 35.8389,
+  "lon": -78.67546
+ },
+ {
+  "name": "Barnes & Noble (Village District)",
+  "category": "Bookstore",
+  "kind": "Chain bookstore",
+  "system": "Barnes & Noble",
+  "town": "Raleigh",
+  "county": "Wake",
+  "address": "436 Daniels St Suite A0107, Raleigh, NC 27605",
+  "website": "https://stores.barnesandnoble.com/store/3403",
+  "notes": "",
+  "lat": 35.78969,
+  "lon": -78.66104
+ },
+ {
+  "name": "Barnes & Noble (Triangle Town Center)",
+  "category": "Bookstore",
+  "kind": "Chain bookstore",
+  "system": "Barnes & Noble",
+  "town": "Raleigh",
+  "county": "Wake",
+  "address": "5959 Triangle Town Blvd Unit 2107, Raleigh, NC 27616",
+  "website": "https://stores.barnesandnoble.com/store/2126",
+  "notes": "Map pin at the mall, approximate",
+  "lat": 35.8695,
+  "lon": -78.5778
+ },
+ {
+  "name": "Barnes & Noble (Cary)",
+  "category": "Bookstore",
+  "kind": "Chain bookstore",
+  "system": "Barnes & Noble",
+  "town": "Cary",
+  "county": "Wake",
+  "address": "1311 Kildaire Farm Rd, Cary, NC 27511",
+  "website": "https://stores.barnesandnoble.com/store/3431",
+  "notes": "",
+  "lat": 35.76051,
+  "lon": -78.78325
+ },
+ {
+  "name": "Barnes & Noble (Knightdale)",
+  "category": "Bookstore",
+  "kind": "Chain bookstore",
+  "system": "Barnes & Noble",
+  "town": "Knightdale",
+  "county": "Wake",
+  "address": "Knightdale Market Place, 1012 Shoppes at Midway Drive, Knightdale, NC 27545",
+  "website": "https://stores.barnesandnoble.com/store/3603",
+  "notes": "",
+  "lat": 35.79716,
+  "lon": -78.50848
+ },
+ {
+  "name": "Barnes & Noble (The Streets at Southpoint)",
+  "category": "Bookstore",
+  "kind": "Chain bookstore",
+  "system": "Barnes & Noble",
+  "town": "Durham",
+  "county": "Durham",
+  "address": "8030 Renaissance Parkway Suite 855, Durham, NC 27713",
+  "website": "https://stores.barnesandnoble.com/store/2109",
+  "notes": "",
+  "lat": 35.90344,
+  "lon": -78.94542
+ },
+ {
+  "name": "Barnes & Noble (New Hope Commons)",
+  "category": "Bookstore",
+  "kind": "Chain bookstore",
+  "system": "Barnes & Noble",
+  "town": "Durham",
+  "county": "Durham",
+  "address": "5400 New Hope Commons, Durham, NC 27707",
+  "website": "https://stores.barnesandnoble.com/store/2631",
+  "notes": "",
+  "lat": 35.95438,
+  "lon": -78.99452
+ },
+ {
+  "name": "Barnes & Noble (Chapel Hill)",
+  "category": "Bookstore",
+  "kind": "Chain bookstore",
+  "system": "Barnes & Noble",
+  "town": "Chapel Hill",
+  "county": "Orange",
+  "address": "University Place, 201 S Estes Dr #200A, Chapel Hill, NC 27514",
+  "website": "https://stores.barnesandnoble.com/store/3596",
+  "notes": "",
+  "lat": 35.92764,
+  "lon": -79.03014
+ },
+ {
+  "name": "Orange County Southern Branch Library",
+  "category": "Library",
+  "kind": "Public library",
+  "system": "Orange County Public Library",
+  "town": "Carrboro",
+  "county": "Orange",
+  "address": "203 S Greensboro St, Carrboro, NC 27510",
+  "website": "https://orangecountync.gov/1152/Locations-Hours",
+  "notes": "In the Drakeford Library Complex; entrance on Roberson St",
+  "lat": 35.90957,
+  "lon": -79.07222
+ },
+ {
+  "name": "North Carolina Museum of Art",
+  "category": "Other Venue",
+  "kind": "Museum",
+  "system": "State of North Carolina (DNCR)",
+  "town": "Raleigh",
+  "county": "Wake",
+  "address": "2110 Blue Ridge Road, Raleigh, NC 27607",
+  "website": "https://ncartmuseum.org/",
+  "notes": "Galleries Wed-Sun 10-5; park open daily",
+  "lat": 35.81019,
+  "lon": -78.70289
+ },
+ {
+  "name": "North Carolina Museum of History",
+  "category": "Other Venue",
+  "kind": "Museum",
+  "system": "State of North Carolina (DNCR)",
+  "town": "Raleigh",
+  "county": "Wake",
+  "address": "5 E Edenton St, Raleigh, NC 27601",
+  "website": "https://www.ncmuseumofhistory.org/",
+  "notes": "Building temporarily closed for renovation (no reopening date); virtual programs continue",
+  "lat": 35.781523,
+  "lon": -78.638487
+ },
+ {
+  "name": "NorthStar Church of the Arts",
+  "category": "Other Venue",
+  "kind": "Arts venue",
+  "system": "NorthStar Church of the Arts",
+  "town": "Durham",
+  "county": "Durham",
+  "address": "220 W Geer St, Durham, NC 27701",
+  "website": "https://www.northstardurham.com/",
+  "notes": "Arts and community space in a former church",
+  "lat": 36.00387,
+  "lon": -78.89645
+ },
+ {
+  "name": "The Wright Village",
+  "category": "Other Venue",
+  "kind": "Community space",
+  "system": "The Wright Village",
+  "town": "Raleigh",
+  "county": "Wake",
+  "address": "315 Hubert St, Suite 2, Raleigh, NC 27603",
+  "website": "https://thewrightvillage.com/",
+  "notes": "Coworking/business hub; some events at The Wright Note Cafe, 399 Hubert St (Vendry lists 420 Hubert St)",
+  "lat": 35.75774,
+  "lon": -78.64954
  }
 ];
 window.TR_EVENTS = [
@@ -4703,6 +4885,26 @@ window.TR_EVENTS = [
  {
   "id": "2026-12-29-212",
   "date": "2026-12-29",
+  "start": "10:15",
+  "end": "10:45",
+  "title": "Preschool Story Time",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill (Kids' Program Room)",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://venunite.com/events/preschool-story-time-8744216658",
+  "notes": "ages 3-6",
+  "description": "Thirty minutes of longer stories, songs and early literacy activities for ages 3 to 6."
+ },
+ {
+  "id": "2026-12-29-213",
+  "date": "2026-12-29",
   "start": "11:00",
   "end": "",
   "title": "Storytime",
@@ -4721,7 +4923,67 @@ window.TR_EVENTS = [
   "description": "Storytime for children at the bookstore."
  },
  {
-  "id": "2026-12-30-213",
+  "id": "2026-12-30-214",
+  "date": "2026-12-30",
+  "start": "10:15",
+  "end": "10:45",
+  "title": "Toddler Time",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill (Kids' Program Room)",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://venunite.com/events/toddler-time-9996633323",
+  "notes": "ages 18-36 months",
+  "description": "A 20-minute story time with short stories, songs, rhymes and movement for ages 18-36 months."
+ },
+ {
+  "id": "2026-12-30-215",
+  "date": "2026-12-30",
+  "start": "11:00",
+  "end": "11:30",
+  "title": "Toddler Time",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill (Kids' Program Room)",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://venunite.com/events/toddler-time-9996633324",
+  "notes": "ages 18-36 months; second session",
+  "description": "A 20-minute story time with short stories, songs, rhymes and movement for ages 18-36 months."
+ },
+ {
+  "id": "2026-12-30-216",
+  "date": "2026-12-30",
+  "start": "12:00",
+  "end": "13:00",
+  "title": "Flexible Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Southwest Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17232596",
+  "notes": "",
+  "description": "Community book club open to all whether or not you've read the month's pick, Wild Dark Shore by Charlotte McConaghy."
+ },
+ {
+  "id": "2026-12-30-217",
   "date": "2026-12-30",
   "start": "18:30",
   "end": "19:30",
@@ -4741,7 +5003,7 @@ window.TR_EVENTS = [
   "description": "Virtual book discussion of Kiss Her Once for Me by Alison Cochrun."
  },
  {
-  "id": "2026-12-31-214",
+  "id": "2026-12-31-218",
   "date": "2026-12-31",
   "start": "10:30",
   "end": "11:30",
@@ -4761,7 +5023,7 @@ window.TR_EVENTS = [
   "description": "Bookseller Johanna Banana leads a weekly storytime of books and songs mainly for toddlers and preschoolers."
  },
  {
-  "id": "2027-01-01-215",
+  "id": "2027-01-01-219",
   "date": "2027-01-01",
   "start": "12:15",
   "end": "12:45",
@@ -4781,7 +5043,27 @@ window.TR_EVENTS = [
   "description": "Library staff turn the pages of the four-volume Birds of America folio for visitors on the first Friday of each month."
  },
  {
-  "id": "2027-01-04-216",
+  "id": "2027-01-03-220",
+  "date": "2027-01-03",
+  "start": "10:30",
+  "end": "12:00",
+  "title": "Silent Book Club Meeting",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://flyleafbooks.com/event/2027-01-03/silent-book-club-meeting",
+  "notes": "",
+  "description": "A quiet reading meetup where attendees bring a book or buy one in the store and read together."
+ },
+ {
+  "id": "2027-01-04-221",
   "date": "2027-01-04",
   "start": "18:00",
   "end": "",
@@ -4801,7 +5083,7 @@ window.TR_EVENTS = [
   "description": "Horror book club reading Happy Hour by Gemma Amor."
  },
  {
-  "id": "2027-01-04-217",
+  "id": "2027-01-04-222",
   "date": "2027-01-04",
   "start": "18:00",
   "end": "",
@@ -4821,7 +5103,27 @@ window.TR_EVENTS = [
   "description": "Page-to-screen book club reading Jurassic Park by Michael Crichton."
  },
  {
-  "id": "2027-01-04-218",
+  "id": "2027-01-04-223",
+  "date": "2027-01-04",
+  "start": "18:30",
+  "end": "",
+  "title": "First Monday Classics: House Made of Dawn",
+  "endDate": "",
+  "host": "Orange County Main Library",
+  "hostType": "Library",
+  "location": "Main Library, Hillsborough",
+  "city": "Hillsborough",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "community-led; end time not stated",
+  "description": "Community-led classics book club discussing N. Scott Momaday's House Made of Dawn."
+ },
+ {
+  "id": "2027-01-04-224",
   "date": "2027-01-04",
   "start": "19:00",
   "end": "",
@@ -4841,7 +5143,7 @@ window.TR_EVENTS = [
   "description": "Members read a mystery on the month's topic and discuss it."
  },
  {
-  "id": "2027-01-04-219",
+  "id": "2027-01-04-225",
   "date": "2027-01-04",
   "start": "19:00",
   "end": "20:00",
@@ -4861,7 +5163,27 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-05-220",
+  "id": "2027-01-05-226",
+  "date": "2027-01-05",
+  "start": "10:15",
+  "end": "10:45",
+  "title": "Preschool Story Time",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill (Kids' Program Room)",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://venunite.com/events/preschool-story-time-8744216659",
+  "notes": "ages 3-6",
+  "description": "Thirty minutes of longer stories, songs and early literacy activities for ages 3 to 6."
+ },
+ {
+  "id": "2027-01-05-227",
   "date": "2027-01-05",
   "start": "14:30",
   "end": "15:30",
@@ -4881,7 +5203,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-05-221",
+  "id": "2027-01-05-228",
   "date": "2027-01-05",
   "start": "15:00",
   "end": "16:00",
@@ -4901,10 +5223,30 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-05-222",
+  "id": "2027-01-05-230",
   "date": "2027-01-05",
-  "start": "17:30",
-  "end": "19:00",
+  "start": "17:45",
+  "end": "",
+  "title": "Samanthas Book Release",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-01-05/samanthas-book-release",
+  "notes": "end time not stated",
+  "description": "Author Jacob Steven Mohr celebrates the release of Samanthas, with preordered copies signed that evening."
+ },
+ {
+  "id": "2027-01-05-229",
+  "date": "2027-01-05",
+  "start": "18:00",
+  "end": "19:30",
   "title": "Kendall Annette: Tylor Whitlock Just Won't Die, with Meredith Adamo",
   "endDate": "",
   "host": "Flyleaf Books",
@@ -4917,11 +5259,11 @@ window.TR_EVENTS = [
    "Author Event"
   ],
   "url": "https://flyleafbooks.com/event/annette-2027",
-  "notes": "seating limited",
+  "notes": "seating priority for book purchasers",
   "description": "Kendall Annette launches a dark rom-com novel in conversation with Meredith Adamo."
  },
  {
-  "id": "2027-01-05-223",
+  "id": "2027-01-05-231",
   "date": "2027-01-05",
   "start": "18:00",
   "end": "",
@@ -4941,7 +5283,27 @@ window.TR_EVENTS = [
   "description": "Evening book club reading To Kill A Mockingbird by Harper Lee."
  },
  {
-  "id": "2027-01-06-224",
+  "id": "2027-01-05-232",
+  "date": "2027-01-05",
+  "start": "18:15",
+  "end": "19:45",
+  "title": "Durham Voices",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18130138",
+  "notes": "space limited; email organizer to join",
+  "description": "Fiction critique group for writers working toward publication."
+ },
+ {
+  "id": "2027-01-06-233",
   "date": "2027-01-06",
   "start": "10:00",
   "end": "11:00",
@@ -4961,7 +5323,27 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-06-225",
+  "id": "2027-01-06-234",
+  "date": "2027-01-06",
+  "start": "10:15",
+  "end": "10:45",
+  "title": "Toddler Time",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill (Kids' Program Room)",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://venunite.com/events/toddler-time-9996633325",
+  "notes": "ages 18-36 months",
+  "description": "A 20-minute story time with short stories, songs, rhymes and movement for ages 18-36 months."
+ },
+ {
+  "id": "2027-01-06-235",
   "date": "2027-01-06",
   "start": "14:30",
   "end": "15:30",
@@ -4981,7 +5363,108 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-07-226",
+  "id": "2027-01-06-236",
+  "date": "2027-01-06",
+  "start": "15:30",
+  "end": "17:00",
+  "title": "Teen Food & Fiction",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16863489",
+  "notes": "teens",
+  "description": "Teens make a snack and then do a relaxed reading session based on the day's book theme."
+ },
+ {
+  "id": "2027-01-06-237",
+  "date": "2027-01-06",
+  "start": "17:30",
+  "end": "19:30",
+  "title": "Shut Up and Write!",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17789775",
+  "notes": "registration required",
+  "description": "Writing session for adults at the Main Library."
+ },
+ {
+  "id": "2027-01-06-238",
+  "date": "2027-01-06",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Forever Young Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Boxyard RTP, Research Triangle Park",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16600747",
+  "notes": "off-site at Boxyard RTP; registration required",
+  "description": "Monthly club for adults who read YA, discussing Everyone's Thinking It by Aleema Omotoni."
+ },
+ {
+  "id": "2027-01-06-239",
+  "date": "2027-01-06",
+  "start": "18:00",
+  "end": "19:30",
+  "title": "Miracle Road - Author Talk",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Talk & Discussion",
+   "Author Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17809796",
+  "notes": "registration required",
+  "description": "Former Durham mayor Bill Bell in conversation with author Mack Paul about his book on the origins of Research Triangle Park."
+ },
+ {
+  "id": "2027-01-06-240",
+  "date": "2027-01-06",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "SciFi & Fantasy Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18176689",
+  "notes": "registration required",
+  "description": "Book club beginning the Mars trilogy with Red Mars."
+ },
+ {
+  "id": "2027-01-07-241",
   "date": "2027-01-07",
   "start": "10:30",
   "end": "11:30",
@@ -5001,7 +5484,7 @@ window.TR_EVENTS = [
   "description": "Bookseller Johanna Banana leads a weekly storytime of books and songs mainly for toddlers and preschoolers."
  },
  {
-  "id": "2027-01-07-227",
+  "id": "2027-01-07-242",
   "date": "2027-01-07",
   "start": "17:30",
   "end": "19:00",
@@ -5021,7 +5504,7 @@ window.TR_EVENTS = [
   "description": "Laurel Ferejohn presents her novel Crossings in conversation with Georgann Eubanks."
  },
  {
-  "id": "2027-01-07-228",
+  "id": "2027-01-07-243",
   "date": "2027-01-07",
   "start": "18:30",
   "end": "19:30",
@@ -5041,7 +5524,47 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-08-229",
+  "id": "2027-01-07-244",
+  "date": "2027-01-07",
+  "start": "19:00",
+  "end": "",
+  "title": "Raleigh Poetry Slam",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Poetry"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-01-07/raleigh-poetry-slam",
+  "notes": "end time not stated",
+  "description": "Poets compete with original poems scored by randomly chosen audience judges, with a guest host this month."
+ },
+ {
+  "id": "2027-01-08-245",
+  "date": "2027-01-08",
+  "start": "12:15",
+  "end": "12:45",
+  "title": "Flipping the Bird Friday",
+  "endDate": "",
+  "host": "Duke University Libraries",
+  "hostType": "Library",
+  "location": "Mary Duke Biddle Room, Rubenstein Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://duke.libcal.com/event/17507374",
+  "notes": "",
+  "description": "Monthly page-turning display of Audubon's Birds of America."
+ },
+ {
+  "id": "2027-01-08-246",
   "date": "2027-01-08",
   "start": "16:00",
   "end": "17:00",
@@ -5061,7 +5584,27 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-08-230",
+  "id": "2027-01-08-247",
+  "date": "2027-01-08",
+  "start": "17:00",
+  "end": "19:00",
+  "title": "Silent Book Club",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-01-08/silent-book-club",
+  "notes": "first come, first served",
+  "description": "Attendees read silently together after a short chat period."
+ },
+ {
+  "id": "2027-01-08-248",
   "date": "2027-01-08",
   "start": "18:30",
   "end": "19:30",
@@ -5081,7 +5624,7 @@ window.TR_EVENTS = [
   "description": "Book club focused on books by queer authors across all genres."
  },
  {
-  "id": "2027-01-08-231",
+  "id": "2027-01-08-249",
   "date": "2027-01-08",
   "start": "19:00",
   "end": "",
@@ -5101,7 +5644,87 @@ window.TR_EVENTS = [
   "description": "Monthly book club that reads queer and trans fiction and nonfiction."
  },
  {
-  "id": "2027-01-10-232",
+  "id": "2027-01-09-250",
+  "date": "2027-01-09",
+  "start": "",
+  "end": "",
+  "title": "Annual Social",
+  "endDate": "",
+  "host": "Orange County Southern Branch Library",
+  "hostType": "Library",
+  "location": "Orange County Public Library Southern Branch, 203 S. Greensboro Street, Carrboro",
+  "city": "Carrboro",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://www.trianglesinc.com/",
+  "notes": "organized by Triangle Sisters in Crime; in person; time not stated",
+  "description": "In-person annual social of the Triangle chapter of Sisters in Crime, a mystery writers' organization."
+ },
+ {
+  "id": "2027-01-09-251",
+  "date": "2027-01-09",
+  "start": "10:30",
+  "end": "12:00",
+  "title": "Page & Pen Writing Workshop: Submitting short fiction to literary magazines",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17561374",
+  "notes": "registration required",
+  "description": "Writing workshop on finding literary journals and submitting short stories for publication."
+ },
+ {
+  "id": "2027-01-09-252",
+  "date": "2027-01-09",
+  "start": "15:00",
+  "end": "16:30",
+  "title": "Memoir Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17859378",
+  "notes": "registration required",
+  "description": "Book club that reads memoirs, discussing Educated by Tara Westover."
+ },
+ {
+  "id": "2027-01-09-253",
+  "date": "2027-01-09",
+  "start": "17:00",
+  "end": "19:00",
+  "title": "Silent Book Club",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-01-09/silent-book-club",
+  "notes": "first come, first served",
+  "description": "Attendees read silently together after a short chat period."
+ },
+ {
+  "id": "2027-01-10-254",
   "date": "2027-01-10",
   "start": "",
   "end": "",
@@ -5121,7 +5744,28 @@ window.TR_EVENTS = [
   "description": "Book club with Wake Forest Indivisible reading Language of the Third Reich by Victor Klemperer."
  },
  {
-  "id": "2027-01-11-233",
+  "id": "2027-01-10-255",
+  "date": "2027-01-10",
+  "start": "14:30",
+  "end": "16:00",
+  "title": "Flyleaf Second Sunday Poetry Series: Arielle Hebert and Becky Gould Gibson",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Poetry",
+   "Author Event"
+  ],
+  "url": "https://flyleafbooks.com/event/january-poetry-series-2027",
+  "notes": "open mic sign-up required",
+  "description": "Featured poets each read for 20 minutes, followed by a book signing and an open mic."
+ },
+ {
+  "id": "2027-01-11-256",
   "date": "2027-01-11",
   "start": "11:00",
   "end": "",
@@ -5141,7 +5785,27 @@ window.TR_EVENTS = [
   "description": "Daytime book club reading The Foursome by Christina Baker Kline."
  },
  {
-  "id": "2027-01-11-234",
+  "id": "2027-01-11-257",
+  "date": "2027-01-11",
+  "start": "16:30",
+  "end": "17:15",
+  "title": "Baby-sitters Club Book Club @ Southwest",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Southwest Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17886422",
+  "notes": "ages 7-12",
+  "description": "Monthly kids' book club discussing a Baby-sitters Club graphic novel, followed by an activity."
+ },
+ {
+  "id": "2027-01-11-258",
   "date": "2027-01-11",
   "start": "18:00",
   "end": "",
@@ -5161,7 +5825,27 @@ window.TR_EVENTS = [
   "description": "Queer book club reading We Burned So Bright by TJ Klune."
  },
  {
-  "id": "2027-01-11-235",
+  "id": "2027-01-11-259",
+  "date": "2027-01-11",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Back to the Bookshelf Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "South Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17366080",
+  "notes": "",
+  "description": "Adult book club revisiting children's classics, reading A Single Shard by Linda Sue Park."
+ },
+ {
+  "id": "2027-01-11-260",
   "date": "2027-01-11",
   "start": "18:30",
   "end": "19:30",
@@ -5181,7 +5865,47 @@ window.TR_EVENTS = [
   "description": "Book club discussing the hottest new fiction titles."
  },
  {
-  "id": "2027-01-11-236",
+  "id": "2027-01-11-261",
+  "date": "2027-01-11",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Mystery Book Club -- The Wife Upstairs",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17657531",
+  "notes": "in person or virtual; register for Zoom link",
+  "description": "Discussion of Rachel Hawkins's novel The Wife Upstairs."
+ },
+ {
+  "id": "2027-01-11-262",
+  "date": "2027-01-11",
+  "start": "18:30",
+  "end": "",
+  "title": "Raleigh Brewing Smut Book Club (OFFSITE)",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Raleigh Brewing Company, 3709 Neil St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Other Venue",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-01-11/raleigh-brewing-smut-book-club-offsite",
+  "notes": "off-site at Raleigh Brewing Company; end time not stated",
+  "description": "Offsite book club at Raleigh Brewing Company for steamy, romance-leaning reads."
+ },
+ {
+  "id": "2027-01-11-263",
   "date": "2027-01-11",
   "start": "19:00",
   "end": "",
@@ -5201,7 +5925,7 @@ window.TR_EVENTS = [
   "description": "Book club open to anyone, choosing books that generally appeal to male readers."
  },
  {
-  "id": "2027-01-11-237",
+  "id": "2027-01-11-264",
   "date": "2027-01-11",
   "start": "21:30",
   "end": "",
@@ -5221,7 +5945,7 @@ window.TR_EVENTS = [
   "description": "After-hours midnight release party for A Court of Forgotten Melody."
  },
  {
-  "id": "2027-01-12-238",
+  "id": "2027-01-12-265",
   "date": "2027-01-12",
   "start": "10:00",
   "end": "11:00",
@@ -5241,7 +5965,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-12-239",
+  "id": "2027-01-12-266",
   "date": "2027-01-12",
   "start": "10:00",
   "end": "11:00",
@@ -5261,7 +5985,47 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-12-240",
+  "id": "2027-01-12-267",
+  "date": "2027-01-12",
+  "start": "10:15",
+  "end": "10:45",
+  "title": "Preschool Story Time",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill (Kids' Program Room)",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://venunite.com/events/preschool-story-time-8744216660",
+  "notes": "ages 3-6",
+  "description": "Thirty minutes of longer stories, songs and early literacy activities for ages 3 to 6."
+ },
+ {
+  "id": "2027-01-12-268",
+  "date": "2027-01-12",
+  "start": "13:00",
+  "end": "",
+  "title": "Short & Sweet: Quick Reads Club - Ethan Frome",
+  "endDate": "",
+  "host": "Orange County Southern Branch Library",
+  "hostType": "Library",
+  "location": "Even Dough Bakery, 203 W. Weaver Street, Carrboro",
+  "city": "Carrboro",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "off-site at Even Dough Bakery; end time not stated",
+  "description": "Librarian-led quick-reads club discussing Edith Wharton's Ethan Frome."
+ },
+ {
+  "id": "2027-01-12-269",
   "date": "2027-01-12",
   "start": "14:30",
   "end": "",
@@ -5281,7 +6045,67 @@ window.TR_EVENTS = [
   "description": "Book club for Osher Lifelong Learning Institute groups that meets on the second Tuesday."
  },
  {
-  "id": "2027-01-12-241",
+  "id": "2027-01-12-270",
+  "date": "2027-01-12",
+  "start": "17:00",
+  "end": "",
+  "title": "Queer Comics Club",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://www.chapelhillpubliclibrary.org/event/queer-comics-club-38347",
+  "notes": "teens; end time not stated",
+  "description": "Monthly teen graphic novel book club focused on LGBTQIA+ stories, led by a library librarian."
+ },
+ {
+  "id": "2027-01-12-271",
+  "date": "2027-01-12",
+  "start": "17:30",
+  "end": "19:00",
+  "title": "Launch for THE RIGHT WAY: The Conservative Worldview from the New Deal to Trumpism",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://flyleafbooks.com/event/right-way-2027",
+  "notes": "",
+  "description": "Book launch for a book on the conservative worldview from the New Deal to Trumpism."
+ },
+ {
+  "id": "2027-01-12-272",
+  "date": "2027-01-12",
+  "start": "17:30",
+  "end": "",
+  "title": "Slam Club - A Raleigh Poet Meetup",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Poetry"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-01-12/slam-club-raleigh-poet-meetup",
+  "notes": "end time not stated",
+  "description": "A monthly slam poet meetup with a warm-up, a reading, writing time and an open mic."
+ },
+ {
+  "id": "2027-01-12-273",
   "date": "2027-01-12",
   "start": "18:00",
   "end": "",
@@ -5301,7 +6125,47 @@ window.TR_EVENTS = [
   "description": "YA for adults book club reading Children of Blood and Bone by Tomi Adeyemi."
  },
  {
-  "id": "2027-01-13-242",
+  "id": "2027-01-12-274",
+  "date": "2027-01-12",
+  "start": "18:00",
+  "end": "20:00",
+  "title": "Silent Book Club",
+  "endDate": "",
+  "host": "Letters Bookshop",
+  "hostType": "Bookstore",
+  "location": "Letters Community Bookshop, 116 W Main St, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Other Venue",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.discoverdurham.com/events/silent-book-club-2",
+  "notes": "free; second floor (stairs)",
+  "description": "Silent Book Club with an hour of quiet reading plus mingling, upstairs at Letters; free."
+ },
+ {
+  "id": "2027-01-12-275",
+  "date": "2027-01-12",
+  "start": "18:30",
+  "end": "",
+  "title": "Tuesday Evening Book Club: Mother, Daughter, Traitor, Spy",
+  "endDate": "",
+  "host": "Orange County Main Library",
+  "hostType": "Library",
+  "location": "Main Library, Hillsborough",
+  "city": "Hillsborough",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "community-led; end time not stated",
+  "description": "Community-led book club discussing Mother, Daughter, Traitor, Spy by Susan Elia MacNeal."
+ },
+ {
+  "id": "2027-01-13-276",
   "date": "2027-01-13",
   "start": "10:00",
   "end": "11:00",
@@ -5321,7 +6185,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-13-243",
+  "id": "2027-01-13-277",
   "date": "2027-01-13",
   "start": "10:00",
   "end": "11:00",
@@ -5341,7 +6205,67 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-13-244",
+  "id": "2027-01-13-278",
+  "date": "2027-01-13",
+  "start": "10:15",
+  "end": "10:45",
+  "title": "Toddler Time",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill (Kids' Program Room)",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://venunite.com/events/toddler-time-9996633327",
+  "notes": "ages 18-36 months",
+  "description": "A 20-minute story time with short stories, songs, rhymes and movement for ages 18-36 months."
+ },
+ {
+  "id": "2027-01-13-279",
+  "date": "2027-01-13",
+  "start": "13:00",
+  "end": "14:00",
+  "title": "Daytime Book Club: What We Can Know",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16613743",
+  "notes": "registration appreciated, not required",
+  "description": "Adult book club discussing Ian McEwan's What We Can Know."
+ },
+ {
+  "id": "2027-01-13-280",
+  "date": "2027-01-13",
+  "start": "14:15",
+  "end": "15:00",
+  "title": "Books and Belonging",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://www.chapelhillpubliclibrary.org/event/books-and-belonging-23902",
+  "notes": "with B3 Coffee",
+  "description": "Books and Belonging program presented by B3 Coffee and Chapel Hill Public Library."
+ },
+ {
+  "id": "2027-01-13-281",
   "date": "2027-01-13",
   "start": "14:30",
   "end": "16:00",
@@ -5361,7 +6285,47 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-13-245",
+  "id": "2027-01-13-282",
+  "date": "2027-01-13",
+  "start": "15:30",
+  "end": "17:00",
+  "title": "Teen Food & Fiction",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16863490",
+  "notes": "teens",
+  "description": "Teens make a snack and then do a relaxed reading session based on the day's book theme."
+ },
+ {
+  "id": "2027-01-13-283",
+  "date": "2027-01-13",
+  "start": "17:30",
+  "end": "19:30",
+  "title": "Shut Up and Write!",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17789776",
+  "notes": "registration required",
+  "description": "Writing session for adults at the Main Library."
+ },
+ {
+  "id": "2027-01-13-284",
   "date": "2027-01-13",
   "start": "18:00",
   "end": "",
@@ -5381,7 +6345,27 @@ window.TR_EVENTS = [
   "description": "Walter Bennett celebrates Sayla Is My Name in conversation with Nell Joslin."
  },
  {
-  "id": "2027-01-13-246",
+  "id": "2027-01-13-285",
+  "date": "2027-01-13",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Genre of the Month Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Boxyard RTP, Research Triangle Park",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18018119",
+  "notes": "off-site at Boxyard RTP; registration required",
+  "description": "Monthly club where members read any book in the month's genre; January is Fantasy."
+ },
+ {
+  "id": "2027-01-13-286",
   "date": "2027-01-13",
   "start": "18:30",
   "end": "",
@@ -5401,7 +6385,7 @@ window.TR_EVENTS = [
   "description": "Therese Anne Fowler launches Perilous Beautiful World in conversation with Amy Einhorn."
  },
  {
-  "id": "2027-01-13-247",
+  "id": "2027-01-13-287",
   "date": "2027-01-13",
   "start": "18:30",
   "end": "19:30",
@@ -5421,7 +6405,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-13-248",
+  "id": "2027-01-13-288",
   "date": "2027-01-13",
   "start": "18:30",
   "end": "19:30",
@@ -5441,7 +6425,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-14-249",
+  "id": "2027-01-14-289",
   "date": "2027-01-14",
   "start": "10:30",
   "end": "11:30",
@@ -5461,7 +6445,7 @@ window.TR_EVENTS = [
   "description": "Bookseller Johanna Banana leads a weekly storytime of books and songs mainly for toddlers and preschoolers."
  },
  {
-  "id": "2027-01-14-250",
+  "id": "2027-01-14-290",
   "date": "2027-01-14",
   "start": "10:30",
   "end": "11:30",
@@ -5481,7 +6465,27 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-14-251",
+  "id": "2027-01-14-291",
+  "date": "2027-01-14",
+  "start": "15:45",
+  "end": "16:45",
+  "title": "Drawn to Graphic Novels: Middle School Book Club @ South Regional",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "South Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17079175",
+  "notes": "grades 6-8; registration required",
+  "description": "Monthly book club for grades 6-8 to read, discuss and sketch graphic novels."
+ },
+ {
+  "id": "2027-01-14-292",
   "date": "2027-01-14",
   "start": "18:00",
   "end": "",
@@ -5501,7 +6505,7 @@ window.TR_EVENTS = [
   "description": "Mystery dinner with the Killer Author Club celebrating the release of their new book Take Back the Night."
  },
  {
-  "id": "2027-01-14-252",
+  "id": "2027-01-14-293",
   "date": "2027-01-14",
   "start": "18:30",
   "end": "20:00",
@@ -5521,7 +6525,27 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-15-253",
+  "id": "2027-01-15-294",
+  "date": "2027-01-15",
+  "start": "10:00",
+  "end": "11:00",
+  "title": "Page Turners Book Club: This is Happiness",
+  "endDate": "",
+  "host": "Orange County Main Library",
+  "hostType": "Library",
+  "location": "Seymour Center, 2551 Homestead Road, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "off-site at Seymour Center; free, no registration",
+  "description": "Librarian-led book club discussing This is Happiness by Niall Williams."
+ },
+ {
+  "id": "2027-01-15-295",
   "date": "2027-01-15",
   "start": "18:30",
   "end": "19:30",
@@ -5541,7 +6565,7 @@ window.TR_EVENTS = [
   "description": "Romance book club for readers who love romance novels."
  },
  {
-  "id": "2027-01-16-254",
+  "id": "2027-01-16-296",
   "date": "2027-01-16",
   "start": "10:15",
   "end": "11:15",
@@ -5561,7 +6585,7 @@ window.TR_EVENTS = [
   "description": "In-store book club that meets Saturday mornings to discuss its current reading."
  },
  {
-  "id": "2027-01-16-255",
+  "id": "2027-01-16-297",
   "date": "2027-01-16",
   "start": "10:30",
   "end": "11:00",
@@ -5581,7 +6605,7 @@ window.TR_EVENTS = [
   "description": "Saturday family storytime with stories, fingerplays and songs."
  },
  {
-  "id": "2027-01-16-256",
+  "id": "2027-01-16-298",
   "date": "2027-01-16",
   "start": "11:00",
   "end": "13:00",
@@ -5601,7 +6625,7 @@ window.TR_EVENTS = [
   "description": "In-store showcase where independent authors share their work with the community."
  },
  {
-  "id": "2027-01-16-257",
+  "id": "2027-01-16-299",
   "date": "2027-01-16",
   "start": "11:00",
   "end": "11:45",
@@ -5621,7 +6645,47 @@ window.TR_EVENTS = [
   "description": "Interactive stories, action songs and finger plays for ages 0-5."
  },
  {
-  "id": "2027-01-16-258",
+  "id": "2027-01-16-300",
+  "date": "2027-01-16",
+  "start": "11:00",
+  "end": "13:00",
+  "title": "Write Types",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18135762",
+  "notes": "registration closed",
+  "description": "Writing critique group for all genres focused on a full manuscript this session."
+ },
+ {
+  "id": "2027-01-16-301",
+  "date": "2027-01-16",
+  "start": "13:00",
+  "end": "15:00",
+  "title": "Shelf to Screen Film Club: Arrival",
+  "endDate": "",
+  "host": "Orange County Southern Branch Library",
+  "hostType": "Library",
+  "location": "Southern Branch, Carrboro",
+  "city": "Carrboro",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "",
+  "description": "Book-to-film club screening Arrival, based on Ted Chiang's Story of Your Life."
+ },
+ {
+  "id": "2027-01-16-302",
   "date": "2027-01-16",
   "start": "17:00",
   "end": "18:00",
@@ -5641,7 +6705,7 @@ window.TR_EVENTS = [
   "description": "Narrative nonfiction book club."
  },
  {
-  "id": "2027-01-17-259",
+  "id": "2027-01-17-303",
   "date": "2027-01-17",
   "start": "16:00",
   "end": "",
@@ -5661,7 +6725,27 @@ window.TR_EVENTS = [
   "description": "Book club that discusses a literary classic, its author, and its importance."
  },
  {
-  "id": "2027-01-18-260",
+  "id": "2027-01-18-304",
+  "date": "2027-01-18",
+  "start": "18:00",
+  "end": "19:30",
+  "title": "Silent Book Club Meeting",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://flyleafbooks.com/event/2027-01-18/silent-book-club-meeting",
+  "notes": "",
+  "description": "A quiet reading meetup where attendees bring a book or buy one in the store and read together."
+ },
+ {
+  "id": "2027-01-18-305",
   "date": "2027-01-18",
   "start": "19:00",
   "end": "",
@@ -5681,7 +6765,47 @@ window.TR_EVENTS = [
   "description": "Book club that explores Middle Eastern culture through literature."
  },
  {
-  "id": "2027-01-19-261",
+  "id": "2027-01-18-306",
+  "date": "2027-01-18",
+  "start": "19:00",
+  "end": "",
+  "title": "Well-Read Black Girl Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-01-18/well-read-black-girl-book-club",
+  "notes": "end time not stated",
+  "description": "Chapter of the Well-Read Black Girl community for Black women readers and writers."
+ },
+ {
+  "id": "2027-01-19-307",
+  "date": "2027-01-19",
+  "start": "10:15",
+  "end": "10:45",
+  "title": "Preschool Story Time",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill (Kids' Program Room)",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://venunite.com/events/preschool-story-time-8744216661",
+  "notes": "ages 3-6",
+  "description": "Thirty minutes of longer stories, songs and early literacy activities for ages 3 to 6."
+ },
+ {
+  "id": "2027-01-19-308",
   "date": "2027-01-19",
   "start": "11:00",
   "end": "12:00",
@@ -5701,7 +6825,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-19-262",
+  "id": "2027-01-19-309",
   "date": "2027-01-19",
   "start": "11:00",
   "end": "12:30",
@@ -5721,7 +6845,27 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-19-263",
+  "id": "2027-01-19-310",
+  "date": "2027-01-19",
+  "start": "17:00",
+  "end": "19:00",
+  "title": "Writer's Club",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-01-19/writers-club",
+  "notes": "",
+  "description": "Writers gather for casual chat about their projects and designated writing time for accountability."
+ },
+ {
+  "id": "2027-01-19-311",
   "date": "2027-01-19",
   "start": "17:30",
   "end": "19:00",
@@ -5741,7 +6885,67 @@ window.TR_EVENTS = [
   "description": "Chinelo Okparanta discusses her novel with Jill McCorkle."
  },
  {
-  "id": "2027-01-20-264",
+  "id": "2027-01-19-312",
+  "date": "2027-01-19",
+  "start": "18:00",
+  "end": "20:00",
+  "title": "Graphic Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Online (Zoom), Durham",
+  "city": "Online",
+  "county": "",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17313772",
+  "notes": "virtual; registration required",
+  "description": "Monthly Zoom meeting to discuss graphic novels and comics."
+ },
+ {
+  "id": "2027-01-19-313",
+  "date": "2027-01-19",
+  "start": "18:15",
+  "end": "19:45",
+  "title": "Durham Voices",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18130139",
+  "notes": "space limited; email organizer to join",
+  "description": "Fiction critique group for writers working toward publication."
+ },
+ {
+  "id": "2027-01-19-314",
+  "date": "2027-01-19",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Fiction Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "South Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16789038",
+  "notes": "",
+  "description": "Monthly discussion of The Strange Case of Jane O. by Karen Thompson Walker."
+ },
+ {
+  "id": "2027-01-20-315",
   "date": "2027-01-20",
   "start": "11:00",
   "end": "",
@@ -5761,7 +6965,87 @@ window.TR_EVENTS = [
   "description": "Historical fiction book club reading The Invincible Miss Cust by Penny Haw."
  },
  {
-  "id": "2027-01-20-265",
+  "id": "2027-01-20-316",
+  "date": "2027-01-20",
+  "start": "12:30",
+  "end": "14:00",
+  "title": "Testers & Tasters Cookbook Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17359424",
+  "notes": "registration required",
+  "description": "Adult cookbook club, marking its tenth anniversary by focusing on four cookbook authors."
+ },
+ {
+  "id": "2027-01-20-317",
+  "date": "2027-01-20",
+  "start": "14:00",
+  "end": "16:00",
+  "title": "Relax and Read at Gray Squirrel Coffee Co.",
+  "endDate": "",
+  "host": "Orange County Southern Branch Library",
+  "hostType": "Library",
+  "location": "Gray Squirrel Coffee Co., 360 E Main St #100, Carrboro",
+  "city": "Carrboro",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "off-site",
+  "description": "Drop-in reading time with no assigned book at Gray Squirrel Coffee."
+ },
+ {
+  "id": "2027-01-20-318",
+  "date": "2027-01-20",
+  "start": "16:00",
+  "end": "17:00",
+  "title": "Magic Treehouse Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Southwest Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17810022",
+  "notes": "ages 4-8; registration required",
+  "description": "Kids' book club exploring Dolphins at Daybreak with crafts, games and discussion."
+ },
+ {
+  "id": "2027-01-20-319",
+  "date": "2027-01-20",
+  "start": "17:30",
+  "end": "19:30",
+  "title": "Shut Up and Write!",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17789777",
+  "notes": "registration required",
+  "description": "Writing session for adults at the Main Library."
+ },
+ {
+  "id": "2027-01-20-320",
   "date": "2027-01-20",
   "start": "18:30",
   "end": "",
@@ -5781,7 +7065,7 @@ window.TR_EVENTS = [
   "description": "Book club reading From the Library of Jurgen Leitner by Premee Mohamed."
  },
  {
-  "id": "2027-01-20-266",
+  "id": "2027-01-20-321",
   "date": "2027-01-20",
   "start": "18:30",
   "end": "",
@@ -5801,7 +7085,7 @@ window.TR_EVENTS = [
   "description": "NC author Therese Anne Fowler in conversation with Sharon Kurtzman."
  },
  {
-  "id": "2027-01-20-267",
+  "id": "2027-01-20-322",
   "date": "2027-01-20",
   "start": "18:30",
   "end": "19:30",
@@ -5821,7 +7105,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-20-268",
+  "id": "2027-01-20-323",
   "date": "2027-01-20",
   "start": "18:30",
   "end": "19:30",
@@ -5841,7 +7125,27 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-21-269",
+  "id": "2027-01-21-324",
+  "date": "2027-01-21",
+  "start": "",
+  "end": "",
+  "title": "The Weird Book Club: The Great God Pan",
+  "endDate": "",
+  "host": "Orange County Southern Branch Library",
+  "hostType": "Library",
+  "location": "Southern Branch, Carrboro",
+  "city": "Carrboro",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "time not stated",
+  "description": "Librarian-led book club discussing Arthur Machen's The Great God Pan."
+ },
+ {
+  "id": "2027-01-21-325",
   "date": "2027-01-21",
   "start": "10:30",
   "end": "11:30",
@@ -5861,7 +7165,27 @@ window.TR_EVENTS = [
   "description": "Bookseller Johanna Banana leads a weekly storytime of books and songs mainly for toddlers and preschoolers."
  },
  {
-  "id": "2027-01-21-270",
+  "id": "2027-01-21-326",
+  "date": "2027-01-21",
+  "start": "15:30",
+  "end": "16:30",
+  "title": "Left on Read: Silent Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18043075",
+  "notes": "tweens and teens",
+  "description": "Teens read on their own for 20-30 minutes, then share book recommendations."
+ },
+ {
+  "id": "2027-01-21-327",
   "date": "2027-01-21",
   "start": "18:00",
   "end": "19:00",
@@ -5881,7 +7205,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-21-271",
+  "id": "2027-01-21-328",
   "date": "2027-01-21",
   "start": "18:30",
   "end": "19:30",
@@ -5901,7 +7225,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-21-272",
+  "id": "2027-01-21-329",
   "date": "2027-01-21",
   "start": "18:30",
   "end": "19:30",
@@ -5921,7 +7245,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-21-273",
+  "id": "2027-01-21-330",
   "date": "2027-01-21",
   "start": "19:00",
   "end": "",
@@ -5941,7 +7265,7 @@ window.TR_EVENTS = [
   "description": "Book club for adult readers of young adult and teen literature."
  },
  {
-  "id": "2027-01-21-274",
+  "id": "2027-01-21-331",
   "date": "2027-01-21",
   "start": "19:00",
   "end": "21:00",
@@ -5961,7 +7285,27 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-23-275",
+  "id": "2027-01-22-332",
+  "date": "2027-01-22",
+  "start": "10:15",
+  "end": "12:00",
+  "title": "Wonderland Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-01-22/wonderland-book-club",
+  "notes": "end time approximate (noon per description)",
+  "description": "Public book club run as an outreach effort of the NC Writers' Network."
+ },
+ {
+  "id": "2027-01-23-333",
   "date": "2027-01-23",
   "start": "15:00",
   "end": "",
@@ -5981,7 +7325,27 @@ window.TR_EVENTS = [
   "description": "Adele Myers celebrates her new novel Belle Haven Finishing School."
  },
  {
-  "id": "2027-01-24-276",
+  "id": "2027-01-23-334",
+  "date": "2027-01-23",
+  "start": "17:00",
+  "end": "",
+  "title": "Quails from the Crypt Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-01-23/quails-crypt-book-club",
+  "notes": "end time not stated",
+  "description": "Book club exploring dark and sinister literature including gothic, weird and dark fantasy."
+ },
+ {
+  "id": "2027-01-24-335",
   "date": "2027-01-24",
   "start": "14:00",
   "end": "",
@@ -6001,7 +7365,7 @@ window.TR_EVENTS = [
   "description": "Therese Anne Fowler discusses her new release Perilous Beautiful World."
  },
  {
-  "id": "2027-01-25-277",
+  "id": "2027-01-25-336",
   "date": "2027-01-25",
   "start": "11:00",
   "end": "12:00",
@@ -6021,7 +7385,7 @@ window.TR_EVENTS = [
   "description": "Mystery book club reading The Keeper of Lost Causes by Jussi Adler-Olsen."
  },
  {
-  "id": "2027-01-25-278",
+  "id": "2027-01-25-337",
   "date": "2027-01-25",
   "start": "14:00",
   "end": "15:00",
@@ -6041,7 +7405,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-25-279",
+  "id": "2027-01-25-338",
   "date": "2027-01-25",
   "start": "15:00",
   "end": "16:00",
@@ -6061,7 +7425,27 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-25-280",
+  "id": "2027-01-25-339",
+  "date": "2027-01-25",
+  "start": "15:30",
+  "end": "16:30",
+  "title": "Teens Make Your Mark: Creative Journaling",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18043112",
+  "notes": "teens; drop-in",
+  "description": "Drop-in space for teens to write in journals or make zines."
+ },
+ {
+  "id": "2027-01-25-340",
   "date": "2027-01-25",
   "start": "18:00",
   "end": "19:00",
@@ -6081,7 +7465,27 @@ window.TR_EVENTS = [
   "description": "Romance book club reading Bluebird Gold by Devney Perry."
  },
  {
-  "id": "2027-01-25-281",
+  "id": "2027-01-25-341",
+  "date": "2027-01-25",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Adult Story Time -- The Twilight Zone",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17895481",
+  "notes": "registration appreciated, not required",
+  "description": "Adults hear read-alouds of contemporary tales in the style of the original Twilight Zone, with hot drinks."
+ },
+ {
+  "id": "2027-01-25-342",
   "date": "2027-01-25",
   "start": "18:30",
   "end": "19:30",
@@ -6101,7 +7505,7 @@ window.TR_EVENTS = [
   "description": "Horror book club that meets on the last Monday of the month."
  },
  {
-  "id": "2027-01-25-282",
+  "id": "2027-01-25-343",
   "date": "2027-01-25",
   "start": "18:30",
   "end": "19:30",
@@ -6121,7 +7525,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-25-283",
+  "id": "2027-01-25-344",
   "date": "2027-01-25",
   "start": "19:00",
   "end": "",
@@ -6141,7 +7545,67 @@ window.TR_EVENTS = [
   "description": "Monthly book club discussing current fiction; new members welcome."
  },
  {
-  "id": "2027-01-26-284",
+  "id": "2027-01-25-345",
+  "date": "2027-01-25",
+  "start": "19:00",
+  "end": "",
+  "title": "Raleigh Romance Readers Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-01-25/raleigh-romance-readers-book-club",
+  "notes": "end time not stated",
+  "description": "Monthly discussion of contemporary, historical and fantasy romance."
+ },
+ {
+  "id": "2027-01-26-346",
+  "date": "2027-01-26",
+  "start": "10:15",
+  "end": "10:45",
+  "title": "Preschool Story Time",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill (Kids' Program Room)",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://venunite.com/events/preschool-story-time-8744216662",
+  "notes": "ages 3-6",
+  "description": "Thirty minutes of longer stories, songs and early literacy activities for ages 3 to 6."
+ },
+ {
+  "id": "2027-01-26-347",
+  "date": "2027-01-26",
+  "start": "11:00",
+  "end": "12:00",
+  "title": "Page & Pen Writing Roundtable",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17895456",
+  "notes": "registration required",
+  "description": "Discussion-based hour on any aspect of creative writing; newcomers welcome."
+ },
+ {
+  "id": "2027-01-26-348",
   "date": "2027-01-26",
   "start": "11:30",
   "end": "12:30",
@@ -6161,7 +7625,107 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-26-285",
+  "id": "2027-01-26-349",
+  "date": "2027-01-26",
+  "start": "16:30",
+  "end": "17:15",
+  "title": "2nd-3rd Grade Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "South Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17902181",
+  "notes": "grades 2-3; registration required",
+  "description": "Kids' book club discussing Peter Pan by J.M. Barrie with video clips and snacks."
+ },
+ {
+  "id": "2027-01-26-350",
+  "date": "2027-01-26",
+  "start": "17:00",
+  "end": "19:00",
+  "title": "Writer's Club",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-01-26/writers-club",
+  "notes": "",
+  "description": "Writers gather for casual chat about their projects and designated writing time for accountability."
+ },
+ {
+  "id": "2027-01-26-351",
+  "date": "2027-01-26",
+  "start": "17:30",
+  "end": "19:00",
+  "title": "Adele Myers presents BELLE HAVEN FINISHING SCHOOL, with Donna Everhart",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://flyleafbooks.com/event/myers-2027",
+  "notes": "",
+  "description": "Author talk on a novel loosely based on a real cover-up, following Birdie and Charlotte."
+ },
+ {
+  "id": "2027-01-26-352",
+  "date": "2027-01-26",
+  "start": "17:30",
+  "end": "18:30",
+  "title": "Blackbird Book Club",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-01-26/blackbird-book-club",
+  "notes": "",
+  "description": "Monthly book club discussing The Berry Pickers by Amanda Peters."
+ },
+ {
+  "id": "2027-01-26-353",
+  "date": "2027-01-26",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "4th Tuesday Book Club: The Midnight Library",
+  "endDate": "",
+  "host": "Orange County Southern Branch Library",
+  "hostType": "Library",
+  "location": "Southern Branch, Carrboro",
+  "city": "Carrboro",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "",
+  "description": "Librarian-led book club discussing Matt Haig's The Midnight Library."
+ },
+ {
+  "id": "2027-01-26-354",
   "date": "2027-01-26",
   "start": "18:30",
   "end": "",
@@ -6181,7 +7745,109 @@ window.TR_EVENTS = [
   "description": "NC author Abigail DeWitt in conversation with Kim Church, followed by a signing."
  },
  {
-  "id": "2027-01-27-286",
+  "id": "2027-01-26-355",
+  "date": "2027-01-26",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Author Talk & Poetry Reading with Dean Bertoli Smith",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Poetry",
+   "Talk & Discussion",
+   "Author Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18184382",
+  "notes": "",
+  "description": "Dean Bertoli Smith reads from and discusses his poetry collection Magic Show, followed by Q&A."
+ },
+ {
+  "id": "2027-01-26-356",
+  "date": "2027-01-26",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Library After Dark: A Silent Reading Club",
+  "endDate": "",
+  "host": "Orange County Main Library",
+  "hostType": "Library",
+  "location": "Main Library, Hillsborough",
+  "city": "Hillsborough",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "",
+  "description": "Silent reading club meeting after hours at the Main Library."
+ },
+ {
+  "id": "2027-01-27-357",
+  "date": "2027-01-27",
+  "start": "10:00",
+  "end": "11:00",
+  "title": "North Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18250892",
+  "notes": "",
+  "description": "Monthly fiction discussion of Mad Mabel by Sally Hepworth."
+ },
+ {
+  "id": "2027-01-27-358",
+  "date": "2027-01-27",
+  "start": "12:00",
+  "end": "13:00",
+  "title": "Flexible Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Southwest Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17937121",
+  "notes": "",
+  "description": "Open book club for any genre; this month's pick is Theo of Golden by Allen Levi."
+ },
+ {
+  "id": "2027-01-27-359",
+  "date": "2027-01-27",
+  "start": "15:30",
+  "end": "17:00",
+  "title": "Teen Food & Fiction",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16863492",
+  "notes": "teens",
+  "description": "Teens make a snack and then read books related to the session's theme."
+ },
+ {
+  "id": "2027-01-27-360",
   "date": "2027-01-27",
   "start": "17:30",
   "end": "",
@@ -6201,7 +7867,27 @@ window.TR_EVENTS = [
   "description": "Nonfiction book club reading This Cursed Beautiful Land by Evan Gershkovich."
  },
  {
-  "id": "2027-01-27-287",
+  "id": "2027-01-27-361",
+  "date": "2027-01-27",
+  "start": "17:30",
+  "end": "19:30",
+  "title": "Shut Up and Write!",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17789778",
+  "notes": "registration required",
+  "description": "Writing session for adults at the Main Library."
+ },
+ {
+  "id": "2027-01-27-362",
   "date": "2027-01-27",
   "start": "18:00",
   "end": "",
@@ -6221,7 +7907,87 @@ window.TR_EVENTS = [
   "description": "Middle-grade author Gordon Korman visits the store for an evening event."
  },
  {
-  "id": "2027-01-27-288",
+  "id": "2027-01-27-363",
+  "date": "2027-01-27",
+  "start": "18:00",
+  "end": "19:30",
+  "title": "Colorful Reads Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Southwest Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17177404",
+  "notes": "registration required",
+  "description": "Monthly discussion of fiction by diverse authors; this month's pick is The Mothers by Brit Bennett."
+ },
+ {
+  "id": "2027-01-27-364",
+  "date": "2027-01-27",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Finance Book Club - Your Money or Your Life",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18149281",
+  "notes": "registration required",
+  "description": "Discussion of Your Money or Your Life and related personal finance topics."
+ },
+ {
+  "id": "2027-01-27-365",
+  "date": "2027-01-27",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Read & Sip",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18075502",
+  "notes": "registration appreciated, not required",
+  "description": "Quiet reading session of about 45 minutes followed by a short group discussion."
+ },
+ {
+  "id": "2027-01-27-366",
+  "date": "2027-01-27",
+  "start": "18:00",
+  "end": "19:30",
+  "title": "Romance Lovers Book Club - Pride and Prejudice retellings",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Online (Zoom), Durham",
+  "city": "Online",
+  "county": "",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18306532",
+  "notes": "virtual; registration required",
+  "description": "Virtual discussion of Pride, Prejudice, and Other Flavors and Written in the Stars."
+ },
+ {
+  "id": "2027-01-27-367",
   "date": "2027-01-27",
   "start": "18:30",
   "end": "19:30",
@@ -6241,7 +8007,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-27-289",
+  "id": "2027-01-27-368",
   "date": "2027-01-27",
   "start": "18:30",
   "end": "19:30",
@@ -6261,7 +8027,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-28-290",
+  "id": "2027-01-28-369",
   "date": "2027-01-28",
   "start": "10:30",
   "end": "11:30",
@@ -6281,7 +8047,7 @@ window.TR_EVENTS = [
   "description": "Bookseller Johanna Banana leads a weekly storytime of books and songs mainly for toddlers and preschoolers."
  },
  {
-  "id": "2027-01-28-291",
+  "id": "2027-01-28-370",
   "date": "2027-01-28",
   "start": "16:00",
   "end": "",
@@ -6302,7 +8068,7 @@ window.TR_EVENTS = [
   "description": "Kids book club reading The Misfits: A Royal Conundrum by Lisa Yee."
  },
  {
-  "id": "2027-01-28-292",
+  "id": "2027-01-28-371",
   "date": "2027-01-28",
   "start": "18:00",
   "end": "",
@@ -6322,7 +8088,27 @@ window.TR_EVENTS = [
   "description": "Classics book club reading The Hunchback of Notre Dame by Victor Hugo."
  },
  {
-  "id": "2027-01-28-293",
+  "id": "2027-01-28-372",
+  "date": "2027-01-28",
+  "start": "18:00",
+  "end": "20:00",
+  "title": "Silent Book Club",
+  "endDate": "",
+  "host": "Letters Bookshop",
+  "hostType": "Bookstore",
+  "location": "Letters Community Bookshop, 116 W Main St, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Other Venue",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.discoverdurham.com/events/silent-book-club-2",
+  "notes": "free; second floor (stairs)",
+  "description": "Silent Book Club with an hour of quiet reading plus mingling, upstairs at Letters; free."
+ },
+ {
+  "id": "2027-01-28-373",
   "date": "2027-01-28",
   "start": "18:30",
   "end": "19:30",
@@ -6342,7 +8128,7 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-28-294",
+  "id": "2027-01-28-374",
   "date": "2027-01-28",
   "start": "19:00",
   "end": "",
@@ -6362,7 +8148,7 @@ window.TR_EVENTS = [
   "description": "Monthly science fiction and fantasy book club."
  },
  {
-  "id": "2027-01-29-295",
+  "id": "2027-01-29-375",
   "date": "2027-01-29",
   "start": "10:15",
   "end": "",
@@ -6382,7 +8168,108 @@ window.TR_EVENTS = [
   "description": "Book club run by the NC Writers' Network, meeting the last Friday of the month."
  },
  {
-  "id": "2027-01-30-296",
+  "id": "2027-01-29-376",
+  "date": "2027-01-29",
+  "start": "18:00",
+  "end": "20:00",
+  "title": "Book Chicks Expo: Author Spotlight & Spill the Tea",
+  "endDate": "",
+  "host": "The Wright Village",
+  "hostType": "Other Venue",
+  "location": "The Wright Village, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Other Venue",
+  "types": [
+   "Special Event",
+   "Author Event"
+  ],
+  "url": "https://www.zeffy.com/en-US/ticketing/book-chicks-expo-raleigh",
+  "notes": "organized by The UNeek Village; ticketed ($25); address not stated",
+  "description": "Opening evening of the Book Chicks author weekend with author spotlights and conversation."
+ },
+ {
+  "id": "2027-01-29-377",
+  "date": "2027-01-29",
+  "start": "19:00",
+  "end": "20:30",
+  "title": "The Ethics of Now with Jedidiah Purdy",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18297534",
+  "notes": "registration for information only; does not guarantee a seat",
+  "description": "Legal theorist and author Jedediah Purdy joins Adriane Lentz-Smith to discuss how human decisions shape law, politics, the economy and nature."
+ },
+ {
+  "id": "2027-01-30-378",
+  "date": "2027-01-30",
+  "start": "",
+  "end": "",
+  "title": "Book Chicks Author Expo",
+  "endDate": "",
+  "host": "The Wright Village",
+  "hostType": "Other Venue",
+  "location": "The Wright Village, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Other Venue",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://www.zeffy.com/en-US/ticketing/book-chicks-expo-raleigh",
+  "notes": "organized by The UNeek Village; ticketed (weekend pass $55); time not stated",
+  "description": "Author expo with book sales, signings, networking and author connections for women readers."
+ },
+ {
+  "id": "2027-01-30-379",
+  "date": "2027-01-30",
+  "start": "10:00",
+  "end": "12:00",
+  "title": "Winter's Glimmers: A Creative Journaling Workshop",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://www.chapelhillpubliclibrary.org/event/nature-journaling-37560",
+  "notes": "registration via library site",
+  "description": "Winter-themed creative journaling session blending expressive arts with nature connection."
+ },
+ {
+  "id": "2027-01-30-380",
+  "date": "2027-01-30",
+  "start": "11:00",
+  "end": "",
+  "title": "Karen Garloch, Stray Voltage, in conversation with Denise Smith Cline",
+  "endDate": "",
+  "host": "McIntyre's Books",
+  "hostType": "Bookstore",
+  "location": "McIntyre's Books, 220 Market St, Pittsboro (Fearrington Village)",
+  "city": "Pittsboro",
+  "county": "Chatham",
+  "space": "Bookstore",
+  "types": [
+   "Talk & Discussion"
+  ],
+  "url": "https://mcintyresbooks.com/event/2027-01-30/karen-garloch-stray-voltage",
+  "notes": "end time not stated",
+  "description": "Karen Garloch discusses her novel Stray Voltage about farm wife Hillie Schumacher."
+ },
+ {
+  "id": "2027-01-30-381",
   "date": "2027-01-30",
   "start": "14:00",
   "end": "",
@@ -6402,7 +8289,7 @@ window.TR_EVENTS = [
   "description": "Author talk and signing with Kate DiCamillo at Meredith College."
  },
  {
-  "id": "2027-01-30-297",
+  "id": "2027-01-30-382",
   "date": "2027-01-30",
   "start": "15:00",
   "end": "16:00",
@@ -6422,7 +8309,87 @@ window.TR_EVENTS = [
   "description": ""
  },
  {
-  "id": "2027-01-31-298",
+  "id": "2027-01-30-383",
+  "date": "2027-01-30",
+  "start": "15:30",
+  "end": "16:30",
+  "title": "Bring Your Own Manga Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17970886",
+  "notes": "registration required",
+  "description": "Bring the manga you're reading to share, discuss and get recommendations, with anime clips and Japanese snacks."
+ },
+ {
+  "id": "2027-01-30-384",
+  "date": "2027-01-30",
+  "start": "17:00",
+  "end": "",
+  "title": "Quails from the Crypt Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-01-30/quails-crypt-book-club",
+  "notes": "end time not stated",
+  "description": "Book club exploring dark and sinister literature including gothic, weird and dark fantasy."
+ },
+ {
+  "id": "2027-01-31-385",
+  "date": "2027-01-31",
+  "start": "",
+  "end": "",
+  "title": "Book Chicks Expo: Ink to Income Workshop",
+  "endDate": "",
+  "host": "The Wright Village",
+  "hostType": "Other Venue",
+  "location": "The Wright Village, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Other Venue",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://www.zeffy.com/en-US/ticketing/book-chicks-expo-raleigh",
+  "notes": "organized by The UNeek Village; ticketed ($40); time not stated",
+  "description": "Author branding workshop closing the Book Chicks author weekend."
+ },
+ {
+  "id": "2027-01-31-386",
+  "date": "2027-01-31",
+  "start": "14:00",
+  "end": "",
+  "title": "North Carolina Poetry Society January Reading",
+  "endDate": "",
+  "host": "McIntyre's Books",
+  "hostType": "Bookstore",
+  "location": "McIntyre's Books, 220 Market St, Pittsboro (Fearrington Village)",
+  "city": "Pittsboro",
+  "county": "Chatham",
+  "space": "Bookstore",
+  "types": [
+   "Poetry"
+  ],
+  "url": "https://mcintyresbooks.com/event/2027-01-31/north-carolina-poetry-society-january-reading",
+  "notes": "end time not stated",
+  "description": "Monthly NC Poetry Society reading featuring documentary poet Ryan Clark."
+ },
+ {
+  "id": "2027-01-31-387",
   "date": "2027-01-31",
   "start": "16:00",
   "end": "",
@@ -6440,5 +8407,2850 @@ window.TR_EVENTS = [
   "url": "https://quailridgebooks.com/event/2027-01-31/qrb-book-club",
   "notes": "new members welcome",
   "description": "Store book club that discusses a current popular work of fiction or nonfiction."
+ },
+ {
+  "id": "2027-02-01-388",
+  "date": "2027-02-01",
+  "start": "18:00",
+  "end": "",
+  "title": "The Book Was Better Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-01/book-was-better-book-club",
+  "notes": "end time not stated; food available to order from the Lemon Tree",
+  "description": "Monthly book club discussing Project Hail Mary by Andy Weir."
+ },
+ {
+  "id": "2027-02-01-389",
+  "date": "2027-02-01",
+  "start": "18:00",
+  "end": "",
+  "title": "Horror Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-01/horror-book-club",
+  "notes": "end time not stated; food available to order from the Lemon Tree",
+  "description": "Monthly horror club discussing Someone You Can Build A Nest In by John Wiswell."
+ },
+ {
+  "id": "2027-02-01-390",
+  "date": "2027-02-01",
+  "start": "18:30",
+  "end": "",
+  "title": "First Monday Classics: Their Eyes Were Watching God",
+  "endDate": "",
+  "host": "Orange County Main Library",
+  "hostType": "Library",
+  "location": "Main Library, Hillsborough",
+  "city": "Hillsborough",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "community-led; end time not stated",
+  "description": "Community-led classics book club discussing Zora Neale Hurston's Their Eyes Were Watching God."
+ },
+ {
+  "id": "2027-02-01-391",
+  "date": "2027-02-01",
+  "start": "19:00",
+  "end": "",
+  "title": "Mystery Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-01/mystery-book-club",
+  "notes": "end time not stated",
+  "description": "Monthly book club where members read a mystery on the month's topic and discuss it."
+ },
+ {
+  "id": "2027-02-01-392",
+  "date": "2027-02-01",
+  "start": "19:00",
+  "end": "20:00",
+  "title": "Novel Readers: Canary Girls",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Eva Perry Regional Library, Apex",
+  "city": "Apex",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://www.wake.gov/events/novel-readers-canary-girls",
+  "notes": "",
+  "description": "Book club discussion of Canary Girls."
+ },
+ {
+  "id": "2027-02-02-393",
+  "date": "2027-02-02",
+  "start": "10:15",
+  "end": "10:45",
+  "title": "Preschool Story Time",
+  "endDate": "",
+  "host": "Chapel Hill Public Library",
+  "hostType": "Library",
+  "location": "Chapel Hill Public Library, 100 Library Dr, Chapel Hill (Kids' Program Room)",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://venunite.com/events/preschool-story-time-8744217093",
+  "notes": "ages 3-6",
+  "description": "Thirty minutes of longer stories, songs and early literacy activities for ages 3 to 6."
+ },
+ {
+  "id": "2027-02-02-394",
+  "date": "2027-02-02",
+  "start": "14:30",
+  "end": "15:30",
+  "title": "Black Girl Baking by Jerrelle Guy",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://www.wake.gov/events/black-girl-baking-jerrelle-guy",
+  "notes": "registration requested (Eventbrite); free",
+  "description": "Monthly cookbook club discussing baking books and sharing baking tips; copies at the Adult Service Desk."
+ },
+ {
+  "id": "2027-02-02-395",
+  "date": "2027-02-02",
+  "start": "15:00",
+  "end": "16:00",
+  "title": "Red Herrings Book Club: The Doorman",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Cary Regional Library, Cary",
+  "city": "Cary",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/red-herrings-book-club-doorman",
+  "notes": "",
+  "description": "Mystery book club discussion of The Doorman."
+ },
+ {
+  "id": "2027-02-02-396",
+  "date": "2027-02-02",
+  "start": "16:30",
+  "end": "17:15",
+  "title": "K-5th Graphic Novels Club: Animals!",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Southeast Regional Library, Garner",
+  "city": "Garner",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://www.wake.gov/events/k-5th-graphic-novels-club-animals",
+  "notes": "grades K-5",
+  "description": "Graphic novels club for kids in grades K-5."
+ },
+ {
+  "id": "2027-02-02-397",
+  "date": "2027-02-02",
+  "start": "18:00",
+  "end": "",
+  "title": "Evening Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-02/evening-book-club",
+  "notes": "end time not stated; food available to order from the Lemon Tree",
+  "description": "Monthly evening club discussing Wild Dark Shore by Charlotte McConaghy."
+ },
+ {
+  "id": "2027-02-02-398",
+  "date": "2027-02-02",
+  "start": "18:15",
+  "end": "19:45",
+  "title": "Durham Voices",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18130140",
+  "notes": "space limited; email organizer to join",
+  "description": "Fiction critique group for writers working toward publication."
+ },
+ {
+  "id": "2027-02-03-399",
+  "date": "2027-02-03",
+  "start": "10:00",
+  "end": "11:00",
+  "title": "Mystery Book Club: Razorblade Tears",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/mystery-book-club-razorblade-tears",
+  "notes": "",
+  "description": "Mystery book club discussion of Razorblade Tears."
+ },
+ {
+  "id": "2027-02-03-400",
+  "date": "2027-02-03",
+  "start": "10:30",
+  "end": "11:30",
+  "title": "Novel Readers Book Club: Family Lore",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Oberlin Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/novel-readers-book-club-family-lore",
+  "notes": "",
+  "description": "Book club discussion of Family Lore."
+ },
+ {
+  "id": "2027-02-03-401",
+  "date": "2027-02-03",
+  "start": "14:30",
+  "end": "15:30",
+  "title": "Cookbook Club: Brilliant Bites: 75 Amazing small bites for any occasion",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Knightdale",
+  "city": "Knightdale",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/cookbook-club-brilliant-bites-75-amazing-small-bites-any-occasion",
+  "notes": "",
+  "description": "Cookbook club discussing Brilliant Bites."
+ },
+ {
+  "id": "2027-02-03-402",
+  "date": "2027-02-03",
+  "start": "15:30",
+  "end": "17:00",
+  "title": "Teen Food & Fiction",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16863493",
+  "notes": "teens",
+  "description": "Teens make a snack and then do a relaxed reading session on the day's theme."
+ },
+ {
+  "id": "2027-02-03-403",
+  "date": "2027-02-03",
+  "start": "17:30",
+  "end": "19:30",
+  "title": "Shut Up and Write!",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17789779",
+  "notes": "registration required",
+  "description": "Writing session for adults at the Main Library."
+ },
+ {
+  "id": "2027-02-03-404",
+  "date": "2027-02-03",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Forever Young Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Boxyard RTP, Research Triangle Park",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16600748",
+  "notes": "off-site at Boxyard RTP; registration required",
+  "description": "Monthly club for adults who read YA, discussing I, Claudia by Mary McCoy."
+ },
+ {
+  "id": "2027-02-04-405",
+  "date": "2027-02-04",
+  "start": "10:30",
+  "end": "11:30",
+  "title": "Storytime with Johanna Banana",
+  "endDate": "",
+  "host": "McIntyre's Books",
+  "hostType": "Bookstore",
+  "location": "McIntyre's Books, 220 Market St, Pittsboro (Fearrington Village)",
+  "city": "Pittsboro",
+  "county": "Chatham",
+  "space": "Bookstore",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://mcintyresbooks.com/event/2027-02-04/storytime-johanna-banana",
+  "notes": "",
+  "description": "Weekly storytime of books and songs led by bookseller Johanna Banana, aimed at toddlers and preschoolers; all ages welcome."
+ },
+ {
+  "id": "2027-02-04-406",
+  "date": "2027-02-04",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Mystery Book Club: Razorblade Tears",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/mystery-book-club-razorblade-tears-0",
+  "notes": "",
+  "description": "Evening mystery book club discussion of Razorblade Tears."
+ },
+ {
+  "id": "2027-02-04-407",
+  "date": "2027-02-04",
+  "start": "19:00",
+  "end": "21:00",
+  "title": "Triangle Comics Creator Network",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Atomic Empire, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18231253",
+  "notes": "off-site at Atomic Empire, 3400 Westgate Dr",
+  "description": "Meetup for Triangle comics writers and artists of any genre or skill level."
+ },
+ {
+  "id": "2027-02-05-408",
+  "date": "2027-02-05",
+  "start": "12:15",
+  "end": "12:45",
+  "title": "Flipping the Bird Friday",
+  "endDate": "",
+  "host": "Duke University Libraries",
+  "hostType": "Library",
+  "location": "Mary Duke Biddle Room, Rubenstein Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://duke.libcal.com/event/17507375",
+  "notes": "",
+  "description": "Monthly page-turning display of Audubon's Birds of America."
+ },
+ {
+  "id": "2027-02-05-409",
+  "date": "2027-02-05",
+  "start": "16:30",
+  "end": "17:15",
+  "title": "Story Explorers Book Club: Love Reads",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Oberlin Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/story-explorers-book-club-love-reads",
+  "notes": "kids",
+  "description": "Children's book club themed around love reads."
+ },
+ {
+  "id": "2027-02-05-410",
+  "date": "2027-02-05",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "(In-person) The Book Club at the End of the Universe Meeting",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://flyleafbooks.com/event/2027-02-05/bceu",
+  "notes": "no RSVP required",
+  "description": "A science-fiction book club with roundtable discussions on topics like AI and world-building."
+ },
+ {
+  "id": "2027-02-06-411",
+  "date": "2027-02-06",
+  "start": "11:00",
+  "end": "13:00",
+  "title": "Write Types",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18136195",
+  "notes": "registration required; submissions due by email Jan 21",
+  "description": "Critique group for writers of any genre that discusses craft and reviews members' work."
+ },
+ {
+  "id": "2027-02-06-412",
+  "date": "2027-02-06",
+  "start": "13:00",
+  "end": "15:00",
+  "title": "Shelf to Screen Film Club: The Color Purple",
+  "endDate": "",
+  "host": "Orange County Southern Branch Library",
+  "hostType": "Library",
+  "location": "Southern Branch, Carrboro",
+  "city": "Carrboro",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "",
+  "description": "Book-to-film club screening The Color Purple (1985), adapted from Alice Walker's novel."
+ },
+ {
+  "id": "2027-02-07-413",
+  "date": "2027-02-07",
+  "start": "",
+  "end": "",
+  "title": "Book Club Against Authoritarianism",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-07/book-club-against-authoritarianism-0",
+  "notes": "time not stated (listed time looked like a placeholder); food available to order from the Lemon Tree",
+  "description": "Monthly book club against authoritarianism; book not yet chosen."
+ },
+ {
+  "id": "2027-02-07-414",
+  "date": "2027-02-07",
+  "start": "10:30",
+  "end": "12:00",
+  "title": "Silent Book Club Meeting",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://flyleafbooks.com/event/2027-02-07/silent-book-club-meeting",
+  "notes": "",
+  "description": "A quiet reading meetup where attendees bring a book or buy one in the store and read together."
+ },
+ {
+  "id": "2027-02-08-415",
+  "date": "2027-02-08",
+  "start": "11:00",
+  "end": "",
+  "title": "Day Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-08/day-book-club",
+  "notes": "end time not stated; food available to order from the Lemon Tree",
+  "description": "Monthly daytime club discussing Hollow Bones by Jodi Picoult."
+ },
+ {
+  "id": "2027-02-08-416",
+  "date": "2027-02-08",
+  "start": "16:30",
+  "end": "17:15",
+  "title": "Baby-sitters Club Book Club @ Southwest",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Southwest Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17886423",
+  "notes": "ages 7-12; registration opens Jan 25",
+  "description": "Monthly kids' book club discussing the Baby-sitters Club graphic novel Karen's Sleepover, with an activity."
+ },
+ {
+  "id": "2027-02-08-417",
+  "date": "2027-02-08",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Back to the Bookshelf Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "South Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17366081",
+  "notes": "",
+  "description": "Adult book club revisiting children's classics, reading Strawberry Girl by Lois Lenski."
+ },
+ {
+  "id": "2027-02-08-418",
+  "date": "2027-02-08",
+  "start": "18:00",
+  "end": "22:00",
+  "title": "Write Night",
+  "endDate": "",
+  "host": "Duke University Libraries",
+  "hostType": "Library",
+  "location": "The Edge, Bostock Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://duke.libcal.com/event/18202377",
+  "notes": "for Duke students; drop-in",
+  "description": "Drop-in evening for student writers with walk-in writing consultations, research help and snacks."
+ },
+ {
+  "id": "2027-02-08-419",
+  "date": "2027-02-08",
+  "start": "18:00",
+  "end": "",
+  "title": "Wake Forest Pride Queer Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-08/wake-forest-pride-queer-book-club",
+  "notes": "end time not stated; food available to order from the Lemon Tree",
+  "description": "Monthly queer book club; book not yet chosen."
+ },
+ {
+  "id": "2027-02-08-420",
+  "date": "2027-02-08",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Mystery Book Club -- Nine Lives",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17657557",
+  "notes": "in person or virtual; register for Zoom link",
+  "description": "Discussion of Peter Swanson's mystery novel Nine Lives."
+ },
+ {
+  "id": "2027-02-08-421",
+  "date": "2027-02-08",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "No Shelf Control Book Club Meeting",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://flyleafbooks.com/event/2027-02-08/no-shelf-control",
+  "notes": "no RSVP required",
+  "description": "A book club that discusses recently released fiction."
+ },
+ {
+  "id": "2027-02-08-422",
+  "date": "2027-02-08",
+  "start": "18:30",
+  "end": "",
+  "title": "Raleigh Brewing Smut Book Club (OFFSITE)",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Raleigh Brewing Company, 3709 Neil St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Other Venue",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-08/raleigh-brewing-smut-book-club-offsite",
+  "notes": "off-site at Raleigh Brewing Company; end time not stated",
+  "description": "Offsite book club at Raleigh Brewing Company for steamy, romance-leaning reads."
+ },
+ {
+  "id": "2027-02-08-423",
+  "date": "2027-02-08",
+  "start": "19:00",
+  "end": "",
+  "title": "Not for Men Only Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-08/not-men-only-book-club",
+  "notes": "end time not stated",
+  "description": "Book club open to all genders reading books that generally appeal to male readers."
+ },
+ {
+  "id": "2027-02-09-424",
+  "date": "2027-02-09",
+  "start": "10:00",
+  "end": "11:00",
+  "title": "How Novel! Book Club: Good Dirt",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Cary Regional Library, Cary",
+  "city": "Cary",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/how-novel-book-club-good-dirt",
+  "notes": "",
+  "description": "Book club discussion of Good Dirt."
+ },
+ {
+  "id": "2027-02-09-425",
+  "date": "2027-02-09",
+  "start": "10:00",
+  "end": "11:00",
+  "title": "Novel Readers: Deacon King Kong",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://www.wake.gov/events/novel-readers-deacon-king-kong",
+  "notes": "",
+  "description": "Book club discussion of Deacon King Kong."
+ },
+ {
+  "id": "2027-02-09-426",
+  "date": "2027-02-09",
+  "start": "11:00",
+  "end": "12:00",
+  "title": "Page & Pen Writing Roundtable",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18107965",
+  "notes": "registration required",
+  "description": "Discussion-based hour on any aspect of creative writing; newcomers welcome."
+ },
+ {
+  "id": "2027-02-09-427",
+  "date": "2027-02-09",
+  "start": "14:30",
+  "end": "",
+  "title": "OLLI Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-09/olli-book-club",
+  "notes": "OLLI members; end time not stated",
+  "description": "Book club for Osher Lifelong Learning Institute members, meeting the second Tuesday."
+ },
+ {
+  "id": "2027-02-09-428",
+  "date": "2027-02-09",
+  "start": "17:30",
+  "end": "19:00",
+  "title": "Nita Tyndall launches A JEALOUS TONGUE, with Tanya Pell",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://flyleafbooks.com/event/tyndall-2027",
+  "notes": "",
+  "description": "Launch event for a sapphic Gothic novel about power, translation and identity."
+ },
+ {
+  "id": "2027-02-09-429",
+  "date": "2027-02-09",
+  "start": "17:30",
+  "end": "",
+  "title": "Slam Club - A Raleigh Poet Meetup",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Poetry"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-02-09/slam-club-raleigh-poet-meetup",
+  "notes": "end time not stated",
+  "description": "A monthly slam poet meetup with a warm-up, a reading, writing time and an open mic."
+ },
+ {
+  "id": "2027-02-09-430",
+  "date": "2027-02-09",
+  "start": "18:00",
+  "end": "20:00",
+  "title": "Silent Book Club",
+  "endDate": "",
+  "host": "Letters Bookshop",
+  "hostType": "Bookstore",
+  "location": "Letters Community Bookshop, 116 W Main St, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Other Venue",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.discoverdurham.com/events/silent-book-club-2",
+  "notes": "free; second floor (stairs)",
+  "description": "Silent Book Club with an hour of quiet reading plus mingling, upstairs at Letters; free."
+ },
+ {
+  "id": "2027-02-09-431",
+  "date": "2027-02-09",
+  "start": "18:00",
+  "end": "",
+  "title": "YA For Adults Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-09/ya-adults-book-club",
+  "notes": "end time not stated; food available to order from the Lemon Tree",
+  "description": "Book club for adult readers of YA; book not yet chosen."
+ },
+ {
+  "id": "2027-02-09-432",
+  "date": "2027-02-09",
+  "start": "18:30",
+  "end": "",
+  "title": "Tuesday Evening Book Club: Surviving Death",
+  "endDate": "",
+  "host": "Orange County Main Library",
+  "hostType": "Library",
+  "location": "Main Library, Hillsborough",
+  "city": "Hillsborough",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "community-led; end time not stated",
+  "description": "Community-led book club discussing Surviving Death by Leslie Kean."
+ },
+ {
+  "id": "2027-02-10-433",
+  "date": "2027-02-10",
+  "start": "10:00",
+  "end": "11:00",
+  "title": "Booktroverts Book Club: The Wedding People",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Northeast Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/booktroverts-book-club-wedding-people",
+  "notes": "",
+  "description": "Book club discussion of The Wedding People."
+ },
+ {
+  "id": "2027-02-10-434",
+  "date": "2027-02-10",
+  "start": "10:00",
+  "end": "11:00",
+  "title": "Wednesday Novel Readers: The Life Cycle of the Common Octopus",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Eva Perry Regional Library, Apex",
+  "city": "Apex",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://www.wake.gov/events/wednesday-novel-readers-life-cycle-common-octopus",
+  "notes": "",
+  "description": "Book club discussion of The Life Cycle of the Common Octopus."
+ },
+ {
+  "id": "2027-02-10-435",
+  "date": "2027-02-10",
+  "start": "13:00",
+  "end": "14:00",
+  "title": "Daytime Book Club: Song of Solomon",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16613761",
+  "notes": "registration optional",
+  "description": "Monthly discussion of Toni Morrison's Song of Solomon; new members welcome."
+ },
+ {
+  "id": "2027-02-10-436",
+  "date": "2027-02-10",
+  "start": "14:30",
+  "end": "16:00",
+  "title": "Novel Readers: Happy Land",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Knightdale",
+  "city": "Knightdale",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://www.wake.gov/events/novel-readers-happy-land",
+  "notes": "",
+  "description": "Book club discussion of Happy Land."
+ },
+ {
+  "id": "2027-02-10-437",
+  "date": "2027-02-10",
+  "start": "17:30",
+  "end": "19:30",
+  "title": "Shut Up and Write!",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17789780",
+  "notes": "registration required",
+  "description": "Writing session for adults at the Main Library."
+ },
+ {
+  "id": "2027-02-10-438",
+  "date": "2027-02-10",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Genre of the Month Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Boxyard RTP, Research Triangle Park",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18018120",
+  "notes": "off-site at Boxyard RTP; registration required",
+  "description": "Members read any book in the month's genre (February: Romance), then meet to discuss it."
+ },
+ {
+  "id": "2027-02-10-439",
+  "date": "2027-02-10",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "The Great Alone by Kristin Hannah",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Zebulon Community Library, Zebulon",
+  "city": "Zebulon",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://www.wake.gov/events/great-alone-kristin-hannah",
+  "notes": "",
+  "description": "Book discussion of The Great Alone by Kristin Hannah."
+ },
+ {
+  "id": "2027-02-10-440",
+  "date": "2027-02-10",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Virtual Variety Book Club: Memorial",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Virtual (online)",
+  "city": "Online",
+  "county": "",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/virtual-variety-book-club-memorial",
+  "notes": "online",
+  "description": "Virtual book club discussion of Memorial."
+ },
+ {
+  "id": "2027-02-11-441",
+  "date": "2027-02-11",
+  "start": "10:30",
+  "end": "11:30",
+  "title": "Storytime with Johanna Banana",
+  "endDate": "",
+  "host": "McIntyre's Books",
+  "hostType": "Bookstore",
+  "location": "McIntyre's Books, 220 Market St, Pittsboro (Fearrington Village)",
+  "city": "Pittsboro",
+  "county": "Chatham",
+  "space": "Bookstore",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://mcintyresbooks.com/event/2027-02-11/storytime-johanna-banana",
+  "notes": "",
+  "description": "Weekly storytime of books and songs led by bookseller Johanna Banana, aimed at toddlers and preschoolers; all ages welcome."
+ },
+ {
+  "id": "2027-02-11-442",
+  "date": "2027-02-11",
+  "start": "10:30",
+  "end": "11:30",
+  "title": "Little Souls by Sandra Dallas",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Southeast Regional Library, Garner",
+  "city": "Garner",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://www.wake.gov/events/little-souls-sandra-dallas",
+  "notes": "",
+  "description": "Book discussion of Little Souls by Sandra Dallas."
+ },
+ {
+  "id": "2027-02-11-443",
+  "date": "2027-02-11",
+  "start": "15:45",
+  "end": "16:45",
+  "title": "Drawn to Graphic Novels: Middle School Book Club @ South Regional",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "South Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17079176",
+  "notes": "grades 6-8; registration required",
+  "description": "Monthly book club for grades 6-8 to read, discuss and sketch graphic novels; theme Sci-Fi Adventures."
+ },
+ {
+  "id": "2027-02-11-444",
+  "date": "2027-02-11",
+  "start": "18:30",
+  "end": "20:00",
+  "title": "Cary Inklings Writing Group",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Cary Regional Library, Cary",
+  "city": "Cary",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://www.wake.gov/events/cary-inklings-writing-group-21",
+  "notes": "",
+  "description": "Writing group meeting at Cary Regional Library."
+ },
+ {
+  "id": "2027-02-12-445",
+  "date": "2027-02-12",
+  "start": "16:00",
+  "end": "17:00",
+  "title": "Wendell BookWorms: Klara and the Sun",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Wendell Community Library, Wendell",
+  "city": "Wendell",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://www.wake.gov/events/wendell-bookworms-klara-and-sun",
+  "notes": "",
+  "description": "Book club discussion of Klara and the Sun."
+ },
+ {
+  "id": "2027-02-12-446",
+  "date": "2027-02-12",
+  "start": "17:00",
+  "end": "19:00",
+  "title": "Silent Book Club",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-02-12/silent-book-club",
+  "notes": "first come, first served",
+  "description": "Attendees read silently together after a short chat period."
+ },
+ {
+  "id": "2027-02-12-447",
+  "date": "2027-02-12",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Genre Nonconforming Book Club Meeting",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://flyleafbooks.com/event/2027-02-12/genre-nonconforming",
+  "notes": "no RSVP required",
+  "description": "An open book club focused on books by queer authors in any genre."
+ },
+ {
+  "id": "2027-02-12-448",
+  "date": "2027-02-12",
+  "start": "19:00",
+  "end": "",
+  "title": "Queer Quails Qlub",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-12/queer-quails-qlub",
+  "notes": "end time not stated",
+  "description": "Monthly group reading queer and trans fiction and nonfiction."
+ },
+ {
+  "id": "2027-02-13-449",
+  "date": "2027-02-13",
+  "start": "",
+  "end": "",
+  "title": "Kerry Cathers: The Birth of Modern Forensics - 1910 to 1940",
+  "endDate": "",
+  "host": "Triangle Sisters in Crime",
+  "hostType": "",
+  "location": "Online (Zoom)",
+  "city": "Online",
+  "county": "",
+  "space": "Other Venue",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://www.trianglesinc.com/",
+  "notes": "virtual; Zoom registration; time not stated",
+  "description": "Talk on the origins of modern forensic science with tips for writing realistic crime fiction."
+ },
+ {
+  "id": "2027-02-13-450",
+  "date": "2027-02-13",
+  "start": "15:00",
+  "end": "16:30",
+  "title": "Memoir Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17859379",
+  "notes": "registration required",
+  "description": "Book club reading memoirs, discussing bell hooks's Bone Black."
+ },
+ {
+  "id": "2027-02-13-451",
+  "date": "2027-02-13",
+  "start": "17:00",
+  "end": "19:00",
+  "title": "Silent Book Club",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-02-13/silent-book-club",
+  "notes": "first come, first served",
+  "description": "Attendees read silently together after a short chat period."
+ },
+ {
+  "id": "2027-02-14-452",
+  "date": "2027-02-14",
+  "start": "14:30",
+  "end": "16:00",
+  "title": "Flyleaf Second Sunday Poetry Series: Crystal Simone Smith and Dean Bartoli Smith",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Poetry",
+   "Author Event"
+  ],
+  "url": "https://flyleafbooks.com/event/february-poetry-2027",
+  "notes": "open mic sign-up requested",
+  "description": "Two featured poets each read for 20 minutes, followed by a book signing and an open mic."
+ },
+ {
+  "id": "2027-02-15-453",
+  "date": "2027-02-15",
+  "start": "15:00",
+  "end": "16:00",
+  "title": "Adult Book Club: The Kindest Lie",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Southgate Community Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/adult-book-club-kindest-lie",
+  "notes": "",
+  "description": "Adult book club discussion of The Kindest Lie."
+ },
+ {
+  "id": "2027-02-15-454",
+  "date": "2027-02-15",
+  "start": "18:00",
+  "end": "19:30",
+  "title": "Silent Book Club Meeting",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://flyleafbooks.com/event/2027-02-15/silent-book-club-meeting",
+  "notes": "",
+  "description": "A quiet reading meetup where attendees bring a book or buy one in the store and read together."
+ },
+ {
+  "id": "2027-02-15-455",
+  "date": "2027-02-15",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Classics: Their Eyes Were Watching God",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://www.wake.gov/events/classics-their-eyes-were-watching-god",
+  "notes": "",
+  "description": "Classics book club discussion of Their Eyes Were Watching God."
+ },
+ {
+  "id": "2027-02-15-456",
+  "date": "2027-02-15",
+  "start": "19:00",
+  "end": "",
+  "title": "Well-Read Black Girl Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-15/well-read-black-girl-book-club",
+  "notes": "end time not stated",
+  "description": "Chapter of the Well-Read Black Girl community for Black women readers and writers."
+ },
+ {
+  "id": "2027-02-15-457",
+  "date": "2027-02-15",
+  "start": "19:00",
+  "end": "",
+  "title": "Understanding the Middle East Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-15/understanding-middle-east-book-club",
+  "notes": "end time not stated",
+  "description": "Book club exploring Middle Eastern culture through poetry, fiction and other literature."
+ },
+ {
+  "id": "2027-02-16-458",
+  "date": "2027-02-16",
+  "start": "11:00",
+  "end": "12:00",
+  "title": "Historical Fiction Book Club: Eleanore of Avignon",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Eva Perry Regional Library, Apex",
+  "city": "Apex",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/historical-fiction-book-club-eleanore-avignon",
+  "notes": "",
+  "description": "Historical fiction book club discussion of Eleanore of Avignon."
+ },
+ {
+  "id": "2027-02-16-459",
+  "date": "2027-02-16",
+  "start": "11:00",
+  "end": "12:30",
+  "title": "Poetry Club: Red",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Northeast Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Poetry"
+  ],
+  "url": "https://www.wake.gov/events/poetry-club-red",
+  "notes": "",
+  "description": "Poetry club meeting on the theme Red."
+ },
+ {
+  "id": "2027-02-16-460",
+  "date": "2027-02-16",
+  "start": "17:00",
+  "end": "19:00",
+  "title": "Writer's Club",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-02-16/writers-club",
+  "notes": "",
+  "description": "Casual accountability time for writers to discuss projects and do designated writing."
+ },
+ {
+  "id": "2027-02-16-461",
+  "date": "2027-02-16",
+  "start": "18:00",
+  "end": "20:00",
+  "title": "Graphic Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Online (Zoom), Durham",
+  "city": "Online",
+  "county": "",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17657596",
+  "notes": "virtual",
+  "description": "Monthly Zoom discussion of graphic novels and comics."
+ },
+ {
+  "id": "2027-02-16-462",
+  "date": "2027-02-16",
+  "start": "18:15",
+  "end": "19:45",
+  "title": "Durham Voices",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18130141",
+  "notes": "space limited; email organizer to join",
+  "description": "Fiction critique group for writers working toward publication."
+ },
+ {
+  "id": "2027-02-16-463",
+  "date": "2027-02-16",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Fiction Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "South Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16789039",
+  "notes": "",
+  "description": "Monthly discussion of The Road to Tender Hearts by Annie Hartnett."
+ },
+ {
+  "id": "2027-02-17-464",
+  "date": "2027-02-17",
+  "start": "11:00",
+  "end": "",
+  "title": "Historical Fiction Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-17/historical-fiction-book-club",
+  "notes": "end time not stated; food available to order from the Lemon Tree",
+  "description": "Monthly historical fiction club discussing A Founding Mother by Stephanie Dray."
+ },
+ {
+  "id": "2027-02-17-465",
+  "date": "2027-02-17",
+  "start": "12:30",
+  "end": "14:00",
+  "title": "Testers & Tasters Cookbook Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17359425",
+  "notes": "",
+  "description": "Cookbook club with a citrus-recipe theme this month."
+ },
+ {
+  "id": "2027-02-17-466",
+  "date": "2027-02-17",
+  "start": "14:00",
+  "end": "16:00",
+  "title": "Relax and Read at Gray Squirrel Coffee Co.",
+  "endDate": "",
+  "host": "Orange County Southern Branch Library",
+  "hostType": "Library",
+  "location": "Gray Squirrel Coffee Co., 360 E Main St #100, Carrboro",
+  "city": "Carrboro",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "off-site",
+  "description": "Drop-in reading time with no assigned book at Gray Squirrel Coffee."
+ },
+ {
+  "id": "2027-02-17-467",
+  "date": "2027-02-17",
+  "start": "15:30",
+  "end": "17:00",
+  "title": "Teen Food & Fiction",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16863495",
+  "notes": "teens",
+  "description": "Teens make a snack and then read books inspired by the day's theme."
+ },
+ {
+  "id": "2027-02-17-468",
+  "date": "2027-02-17",
+  "start": "16:00",
+  "end": "17:00",
+  "title": "Magic Treehouse Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Southwest Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17810023",
+  "notes": "ages 4-8; registration appreciated",
+  "description": "Kids' book club exploring Ghost Town at Sundown with crafts, games and discussion."
+ },
+ {
+  "id": "2027-02-17-469",
+  "date": "2027-02-17",
+  "start": "16:30",
+  "end": "17:30",
+  "title": "Tween Manga Book Club",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/tween-manga-book-club-2",
+  "notes": "tweens",
+  "description": "Manga book club for tweens."
+ },
+ {
+  "id": "2027-02-17-470",
+  "date": "2027-02-17",
+  "start": "17:30",
+  "end": "19:30",
+  "title": "Shut Up and Write!",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17789781",
+  "notes": "registration required",
+  "description": "Writing session for adults at the Main Library."
+ },
+ {
+  "id": "2027-02-17-471",
+  "date": "2027-02-17",
+  "start": "18:30",
+  "end": "",
+  "title": "WTF Did I Just Read? Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-17/wtf-did-i-just-read-book-club",
+  "notes": "end time not stated; food available to order from the Lemon Tree",
+  "description": "Monthly club discussing The Master and Margarita by Mikhail Bulgakov."
+ },
+ {
+  "id": "2027-02-17-472",
+  "date": "2027-02-17",
+  "start": "18:30",
+  "end": "",
+  "title": "Sarah Bessey",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://quailridgebooks.com/event/sarahbessey27",
+  "notes": "ticketed, SOLD OUT (waitlist on Eventbrite); end time not stated",
+  "description": "Sarah Bessey in conversation with Kate Bowler, followed by a book signing."
+ },
+ {
+  "id": "2027-02-17-473",
+  "date": "2027-02-17",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Cookbook Book Club: Healthy Slow Cooker",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Northeast Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/cookbook-book-club-healthy-slow-cooker",
+  "notes": "",
+  "description": "Cookbook club discussing Healthy Slow Cooker."
+ },
+ {
+  "id": "2027-02-17-474",
+  "date": "2027-02-17",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Infinite Worlds Book Club: The Unmaking of June Farrow",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Virtual (online)",
+  "city": "Online",
+  "county": "",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/infinite-worlds-book-club-unmaking-june-farrow",
+  "notes": "online",
+  "description": "Virtual book club discussion of The Unmaking of June Farrow."
+ },
+ {
+  "id": "2027-02-18-475",
+  "date": "2027-02-18",
+  "start": "10:30",
+  "end": "11:30",
+  "title": "Storytime with Johanna Banana",
+  "endDate": "",
+  "host": "McIntyre's Books",
+  "hostType": "Bookstore",
+  "location": "McIntyre's Books, 220 Market St, Pittsboro (Fearrington Village)",
+  "city": "Pittsboro",
+  "county": "Chatham",
+  "space": "Bookstore",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://mcintyresbooks.com/event/2027-02-18/storytime-johanna-banana",
+  "notes": "",
+  "description": "Weekly storytime of books and songs led by bookseller Johanna Banana, aimed at toddlers and preschoolers; all ages welcome."
+ },
+ {
+  "id": "2027-02-18-476",
+  "date": "2027-02-18",
+  "start": "14:30",
+  "end": "16:00",
+  "title": "The Write Stuff! Creative Writing Group",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Southeast Regional Library, Garner",
+  "city": "Garner",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://www.wake.gov/events/write-stuff-creative-writing-group-11",
+  "notes": "",
+  "description": "Creative writing group meeting."
+ },
+ {
+  "id": "2027-02-18-477",
+  "date": "2027-02-18",
+  "start": "17:30",
+  "end": "",
+  "title": "Leah Abrams presents DATED, with Nida Allam",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://flyleafbooks.com/event/abrams-2027",
+  "notes": "end time not stated",
+  "description": "Talk on a debut novel in which a young political staffer's grandmother secretly impersonates her."
+ },
+ {
+  "id": "2027-02-18-478",
+  "date": "2027-02-18",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Athens Drive Book Club: Chain-gang All-stars",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Athens Drive Community Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/athens-drive-book-club-chain-gang-all-stars",
+  "notes": "",
+  "description": "Book club discussion of Chain-Gang All-Stars."
+ },
+ {
+  "id": "2027-02-18-479",
+  "date": "2027-02-18",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Graphic Novel Book Club: Big Black: Stand at Attica",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Virtual (online)",
+  "city": "Online",
+  "county": "",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/graphic-novel-book-club-big-black-stand-attica",
+  "notes": "online",
+  "description": "Virtual graphic novel book club discussion of Big Black: Stand at Attica."
+ },
+ {
+  "id": "2027-02-18-480",
+  "date": "2027-02-18",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "New Romantics Book Club: As You Wish by Leesa Cross-Smith",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Knightdale",
+  "city": "Knightdale",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/new-romantics-book-club-you-wish-leesa-cross-smith",
+  "notes": "",
+  "description": "Romance book club discussion of As You Wish by Leesa Cross-Smith."
+ },
+ {
+  "id": "2027-02-18-481",
+  "date": "2027-02-18",
+  "start": "19:00",
+  "end": "",
+  "title": "Forever Young Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-18/forever-young-book-club",
+  "notes": "end time not stated",
+  "description": "Book club for adults who read young adult and teen literature."
+ },
+ {
+  "id": "2027-02-18-482",
+  "date": "2027-02-18",
+  "start": "19:00",
+  "end": "20:00",
+  "title": "Real Reads Book Club: Replaceable You by Mary Roach",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Cary Regional Library, Cary",
+  "city": "Cary",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/real-reads-book-club-replaceable-you-mary-roach",
+  "notes": "",
+  "description": "Nonfiction book club discussion of Replaceable You by Mary Roach."
+ },
+ {
+  "id": "2027-02-19-483",
+  "date": "2027-02-19",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "The New Romantics Book Club Meeting",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://flyleafbooks.com/event/2027-02-19/new-romantics",
+  "notes": "no RSVP required",
+  "description": "An open book club for romance readers."
+ },
+ {
+  "id": "2027-02-20-484",
+  "date": "2027-02-20",
+  "start": "10:15",
+  "end": "11:15",
+  "title": "Saturday Morning Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-20/saturday-morning-book-club",
+  "notes": "",
+  "description": "Book club meeting the third Saturday morning; new members welcome."
+ },
+ {
+  "id": "2027-02-20-485",
+  "date": "2027-02-20",
+  "start": "10:30",
+  "end": "12:00",
+  "title": "Page & Pen Writing Workshop -- Endings",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17901961",
+  "notes": "registration required",
+  "description": "Adult creative-writing workshop on how stories, novels, movies and plays end and why some endings work."
+ },
+ {
+  "id": "2027-02-20-486",
+  "date": "2027-02-20",
+  "start": "17:00",
+  "end": "18:00",
+  "title": "Tell It Slant Book Club Meeting",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://flyleafbooks.com/event/2027-02-20/tell-it-slant",
+  "notes": "no RSVP required",
+  "description": "An open book club for narrative nonfiction."
+ },
+ {
+  "id": "2027-02-21-487",
+  "date": "2027-02-21",
+  "start": "",
+  "end": "",
+  "title": "W. Jason Miller: Don't Let Me Be Misunderstood",
+  "endDate": "",
+  "host": "North Carolina Museum of Art",
+  "hostType": "Other Venue",
+  "location": "North Carolina Museum of Art, 2110 Blue Ridge Road, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Other Venue",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://uncpressblog.com/event/w-jason-miller-nc-museum-of-art/",
+  "notes": "time not stated; not found on museum site",
+  "description": "W. Jason Miller discusses his book on Nina Simone, Langston Hughes and the birth of Black Power."
+ },
+ {
+  "id": "2027-02-21-488",
+  "date": "2027-02-21",
+  "start": "16:00",
+  "end": "",
+  "title": "Literary Pursuits Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-21/literary-pursuits-book-club",
+  "notes": "end time not stated",
+  "description": "Monthly discussion of a literary classic, its author and its importance."
+ },
+ {
+  "id": "2027-02-22-489",
+  "date": "2027-02-22",
+  "start": "11:00",
+  "end": "12:00",
+  "title": "Mystery Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-22/mystery-book-club",
+  "notes": "food available to order from the Lemon Tree",
+  "description": "Monthly mystery club discussing The Scholar by Dervla McTiernan."
+ },
+ {
+  "id": "2027-02-22-490",
+  "date": "2027-02-22",
+  "start": "14:00",
+  "end": "15:00",
+  "title": "Non-Fiction Book Club: 1929",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/non-fiction-book-club-1929",
+  "notes": "",
+  "description": "Nonfiction book club discussion of 1929."
+ },
+ {
+  "id": "2027-02-22-491",
+  "date": "2027-02-22",
+  "start": "15:30",
+  "end": "16:30",
+  "title": "Teen Manga Meetup!",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18242036",
+  "notes": "middle grade and teens",
+  "description": "Teens bring favorite manga and graphic novels to share and discuss, with a manga craft."
+ },
+ {
+  "id": "2027-02-22-492",
+  "date": "2027-02-22",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Adult Story Time -- Love and Death",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17903258",
+  "notes": "registration optional",
+  "description": "Evening read-aloud of two stories from the Songs of Love & Death anthology, with hot drinks."
+ },
+ {
+  "id": "2027-02-22-493",
+  "date": "2027-02-22",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Romance Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-22/romance-book-club",
+  "notes": "food available to order from the Lemon Tree",
+  "description": "Monthly romance club discussing The Missed Connection by Tia Williams."
+ },
+ {
+  "id": "2027-02-22-494",
+  "date": "2027-02-22",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Nightmare Society Book Club Meeting",
+  "endDate": "",
+  "host": "Flyleaf Books",
+  "hostType": "Bookstore",
+  "location": "Flyleaf Books, 752 Martin Luther King Jr Blvd, Chapel Hill",
+  "city": "Chapel Hill",
+  "county": "Orange",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://flyleafbooks.com/event/2027-02-22/nightmare-society",
+  "notes": "",
+  "description": "A horror book club that meets on the last Monday of each month."
+ },
+ {
+  "id": "2027-02-22-495",
+  "date": "2027-02-22",
+  "start": "19:00",
+  "end": "",
+  "title": "Contemporary Fiction Book Club (OFFSITE)",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-22/contemporary-fiction-book-club-offsite",
+  "notes": "off-site, venue not stated (email store for details); end time not stated",
+  "description": "Monthly discussion of current fiction meeting offsite on the fourth Monday; drop-ins welcome."
+ },
+ {
+  "id": "2027-02-22-496",
+  "date": "2027-02-22",
+  "start": "19:00",
+  "end": "",
+  "title": "Raleigh Romance Readers Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-22/raleigh-romance-readers-book-club",
+  "notes": "end time not stated",
+  "description": "Monthly discussion of contemporary, historical and fantasy romance."
+ },
+ {
+  "id": "2027-02-23-497",
+  "date": "2027-02-23",
+  "start": "11:30",
+  "end": "12:30",
+  "title": "Cookbook Club: Mooncakes & Milk Bread by Kristina Cho",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Southeast Regional Library, Garner",
+  "city": "Garner",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/cookbook-club-mooncakes-milk-bread-kristina-cho",
+  "notes": "",
+  "description": "Cookbook club discussing Mooncakes & Milk Bread by Kristina Cho."
+ },
+ {
+  "id": "2027-02-23-498",
+  "date": "2027-02-23",
+  "start": "16:30",
+  "end": "17:15",
+  "title": "2nd-3rd Grade Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "South Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17902223",
+  "notes": "grades 2-3; registration required",
+  "description": "Kids' book club discussing Roald Dahl's Charlie and the Chocolate Factory with video clips and snacks."
+ },
+ {
+  "id": "2027-02-23-499",
+  "date": "2027-02-23",
+  "start": "17:00",
+  "end": "19:00",
+  "title": "Writer's Club",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Writing"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-02-23/writers-club",
+  "notes": "",
+  "description": "Casual accountability time for writers to discuss projects and do designated writing."
+ },
+ {
+  "id": "2027-02-23-500",
+  "date": "2027-02-23",
+  "start": "17:30",
+  "end": "18:30",
+  "title": "Blackbird Book Club",
+  "endDate": "",
+  "host": "Blackbird Books & Coffee",
+  "hostType": "Bookstore",
+  "location": "Blackbird Books & Coffee, 323 Blake St, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://blackbirdbooksandcoffee.com/event/2027-02-23/blackbird-book-club",
+  "notes": "",
+  "description": "Monthly book club, held the last Tuesday of the month, to discuss that month's pick."
+ },
+ {
+  "id": "2027-02-23-501",
+  "date": "2027-02-23",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "4th Tuesday Book Club: The Nickel Boys",
+  "endDate": "",
+  "host": "Orange County Southern Branch Library",
+  "hostType": "Library",
+  "location": "Southern Branch, Carrboro",
+  "city": "Carrboro",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "",
+  "description": "Librarian-led book club discussing Colson Whitehead's The Nickel Boys."
+ },
+ {
+  "id": "2027-02-23-502",
+  "date": "2027-02-23",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Library After Dark: A Silent Reading Club",
+  "endDate": "",
+  "host": "Orange County Main Library",
+  "hostType": "Library",
+  "location": "Main Library, Hillsborough",
+  "city": "Hillsborough",
+  "county": "Orange",
+  "space": "Library",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://orangecountync.gov/1292/Book-Clubs",
+  "notes": "",
+  "description": "Silent reading club meeting after hours at the Main Library."
+ },
+ {
+  "id": "2027-02-24-503",
+  "date": "2027-02-24",
+  "start": "11:00",
+  "end": "12:00",
+  "title": "A Novel Idea: Book Discussion Group",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Fuquay-Varina Community Library, Fuquay-Varina",
+  "city": "Fuquay-Varina",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Talk & Discussion"
+  ],
+  "url": "https://www.wake.gov/events/novel-idea-book-discussion-group-1",
+  "notes": "",
+  "description": "Monthly book discussion group."
+ },
+ {
+  "id": "2027-02-24-504",
+  "date": "2027-02-24",
+  "start": "12:00",
+  "end": "13:00",
+  "title": "Flexible Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Southwest Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17937321",
+  "notes": "",
+  "description": "Community book club open to all; this month's pick is The Buddha in Your Mirror."
+ },
+ {
+  "id": "2027-02-24-505",
+  "date": "2027-02-24",
+  "start": "12:00",
+  "end": "13:00",
+  "title": "History at High Noon: Fight Songs - Ed Southern",
+  "endDate": "",
+  "host": "North Carolina Museum of History",
+  "hostType": "Other Venue",
+  "location": "Online (virtual program)",
+  "city": "Online",
+  "county": "",
+  "space": "Other Venue",
+  "types": [
+   "Author Event"
+  ],
+  "url": "https://www.ncmuseumofhistory.org/news/events/history-high-noon-fight-songs-story-love-and-sports-complicated-south",
+  "notes": "virtual; Eventbrite registration",
+  "description": "Author Ed Southern discusses his book Fight Songs: A Story of Love and Sports in a Complicated South."
+ },
+ {
+  "id": "2027-02-24-506",
+  "date": "2027-02-24",
+  "start": "13:30",
+  "end": "15:00",
+  "title": "Teen Food & Fiction",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "North Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/16863496",
+  "notes": "teens",
+  "description": "Teens cook a simple snack, then read a book related to the day's theme."
+ },
+ {
+  "id": "2027-02-24-507",
+  "date": "2027-02-24",
+  "start": "17:30",
+  "end": "19:30",
+  "title": "Shut Up and Write!",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17789782",
+  "notes": "registration required",
+  "description": "Writing session for adults at the Main Library."
+ },
+ {
+  "id": "2027-02-24-508",
+  "date": "2027-02-24",
+  "start": "17:30",
+  "end": "",
+  "title": "Nonfiction Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-24/nonfiction-book-club",
+  "notes": "end time not stated; food available to order from the Lemon Tree",
+  "description": "Monthly nonfiction club discussing Quiet by Susan Cain."
+ },
+ {
+  "id": "2027-02-24-509",
+  "date": "2027-02-24",
+  "start": "18:00",
+  "end": "19:30",
+  "title": "Colorful Reads Book Club",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Lakewood Social, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/17179375",
+  "notes": "off-site at Lakewood Social, 1920 Chapel Hill Rd; registration required; no book discussion this month",
+  "description": "Celebration of the club's five years, with no facilitated discussion or February pick."
+ },
+ {
+  "id": "2027-02-24-510",
+  "date": "2027-02-24",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Finance Book Club - Tax Planning To and Through Early Retirement",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18307444",
+  "notes": "registration required",
+  "description": "Finance book club discussing Tax Planning To and Through Early Retirement by Cody Garrett and Sean Mullaney."
+ },
+ {
+  "id": "2027-02-24-511",
+  "date": "2027-02-24",
+  "start": "18:00",
+  "end": "19:00",
+  "title": "Read & Sip",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "East Regional Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18075503",
+  "notes": "registration appreciated, not required",
+  "description": "Read your own book for 45 minutes, then discuss for 15 minutes."
+ },
+ {
+  "id": "2027-02-24-512",
+  "date": "2027-02-24",
+  "start": "18:00",
+  "end": "19:30",
+  "title": "Romance Lovers Book Club- Black History Month",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Online (Zoom), Durham",
+  "city": "Online",
+  "county": "",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18306542",
+  "notes": "virtual; registration required",
+  "description": "Discussion of The Great Misfortune of Stella Sedgwick and Don't Tell Me How It Ends."
+ },
+ {
+  "id": "2027-02-24-513",
+  "date": "2027-02-24",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Love on the Page Book Club: The Everlasting",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Virtual (online)",
+  "city": "Online",
+  "county": "",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/love-page-book-club-everlasting",
+  "notes": "online",
+  "description": "Virtual book club discussion of The Everlasting."
+ },
+ {
+  "id": "2027-02-24-514",
+  "date": "2027-02-24",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Notable Novels Book Club: On Earth We're Briefly Gorgeous",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Cary Regional Library, Cary",
+  "city": "Cary",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/notable-novels-book-club-earth-were-briefly-gorgeous",
+  "notes": "",
+  "description": "Book club discussion of On Earth We're Briefly Gorgeous."
+ },
+ {
+  "id": "2027-02-25-515",
+  "date": "2027-02-25",
+  "start": "10:30",
+  "end": "11:30",
+  "title": "Storytime with Johanna Banana",
+  "endDate": "",
+  "host": "McIntyre's Books",
+  "hostType": "Bookstore",
+  "location": "McIntyre's Books, 220 Market St, Pittsboro (Fearrington Village)",
+  "city": "Pittsboro",
+  "county": "Chatham",
+  "space": "Bookstore",
+  "types": [
+   "For Kids"
+  ],
+  "url": "https://mcintyresbooks.com/event/2027-02-25/storytime-johanna-banana",
+  "notes": "",
+  "description": "Weekly storytime of books and songs led by bookseller Johanna Banana, aimed at toddlers and preschoolers; all ages welcome."
+ },
+ {
+  "id": "2027-02-25-516",
+  "date": "2027-02-25",
+  "start": "13:00",
+  "end": "14:00",
+  "title": "Non-Fiction Book Club: Who Ate the First Oyster?",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Oberlin Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/non-fiction-book-club-who-ate-first-oyster",
+  "notes": "",
+  "description": "Nonfiction book club discussion of Who Ate the First Oyster?"
+ },
+ {
+  "id": "2027-02-25-517",
+  "date": "2027-02-25",
+  "start": "16:00",
+  "end": "",
+  "title": "Kids Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "For Kids",
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-25/kids-book-club",
+  "notes": "end time not stated; food available to order from the Lemon Tree",
+  "description": "Children's book club discussing Gregor the Overlander by Suzanne Collins."
+ },
+ {
+  "id": "2027-02-25-518",
+  "date": "2027-02-25",
+  "start": "18:00",
+  "end": "20:00",
+  "title": "Silent Book Club",
+  "endDate": "",
+  "host": "Letters Bookshop",
+  "hostType": "Bookstore",
+  "location": "Letters Community Bookshop, 116 W Main St, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Other Venue",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.discoverdurham.com/events/silent-book-club-2",
+  "notes": "free; second floor (stairs)",
+  "description": "Silent Book Club with an hour of quiet reading plus mingling, upstairs at Letters; free."
+ },
+ {
+  "id": "2027-02-25-519",
+  "date": "2027-02-25",
+  "start": "18:00",
+  "end": "",
+  "title": "Classics Book Club",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://page158books.com/event/2027-02-25/classics-book-club",
+  "notes": "end time not stated; food available to order from the Lemon Tree",
+  "description": "Monthly classics club; book not yet chosen."
+ },
+ {
+  "id": "2027-02-25-520",
+  "date": "2027-02-25",
+  "start": "18:30",
+  "end": "19:30",
+  "title": "Global Reads Book Club: Afterlives",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Northeast Regional Library, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://www.wake.gov/events/global-reads-book-club-afterlives",
+  "notes": "",
+  "description": "Book club discussion of Afterlives."
+ },
+ {
+  "id": "2027-02-25-521",
+  "date": "2027-02-25",
+  "start": "19:00",
+  "end": "",
+  "title": "Sci-Fi/Fantasy Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-25/sci-fifantasy-book-club",
+  "notes": "end time not stated",
+  "description": "Monthly science fiction and fantasy book club moderated by the assistant general manager."
+ },
+ {
+  "id": "2027-02-25-522",
+  "date": "2027-02-25",
+  "start": "19:30",
+  "end": "22:00",
+  "title": "I.T.S Scrimmage Raleigh-Durham",
+  "endDate": "",
+  "host": "NorthStar Church of the Arts",
+  "hostType": "Other Venue",
+  "location": "NorthStar Church of the Arts, 220 West Geer Street, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Other Venue",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://allevents.in/durham/its-scrimmage-raleigh-durham-nc/100002005879775405",
+  "notes": "organized by I.T.S Slam; ticketed ($19.19); doors 19:00",
+  "description": "In-person poetry slam where ten poets compete in two rounds for cash prizes."
+ },
+ {
+  "id": "2027-02-26-523",
+  "date": "2027-02-26",
+  "start": "10:15",
+  "end": "12:00",
+  "title": "Wonderland Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-26/wonderland-book-club",
+  "notes": "end time approximate (noon per description)",
+  "description": "Public book club run as an outreach effort of the NC Writers' Network."
+ },
+ {
+  "id": "2027-02-27-524",
+  "date": "2027-02-27",
+  "start": "14:00",
+  "end": "15:30",
+  "title": "Author Talk with Dean Bartoli Smith: Poetry, Personal Histories, and the Grateful Dead",
+  "endDate": "",
+  "host": "Durham County Libraries",
+  "hostType": "Library",
+  "location": "Main Library, Durham",
+  "city": "Durham",
+  "county": "Durham",
+  "space": "Library",
+  "types": [
+   "Poetry",
+   "Talk & Discussion",
+   "Author Event"
+  ],
+  "url": "https://durhamcountylibrary.libcal.com/event/18141239",
+  "notes": "book signing 3:00-3:30",
+  "description": "Poet Dean Bartoli Smith reads from Magic Show: Poems, followed by Q&A and a book signing."
+ },
+ {
+  "id": "2027-02-27-525",
+  "date": "2027-02-27",
+  "start": "15:00",
+  "end": "",
+  "title": "Author Event: Jill Caugherty in Conversation with Heather Bell Adams",
+  "endDate": "",
+  "host": "Page 158 Books",
+  "hostType": "Bookstore",
+  "location": "Page 158 Books, 415 Brooks St Suite B, Wake Forest",
+  "city": "Wake Forest",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Talk & Discussion",
+   "Author Event"
+  ],
+  "url": "https://page158books.com/event/2027-02-27/author-event-jill-caugherty-conversation-heather-bell-adams",
+  "notes": "RSVP/tickets via Eventbrite; end time not stated",
+  "description": "Local author Jill Caugherty talks with Heather Bell Adams about her new novel The Throwaway Women."
+ },
+ {
+  "id": "2027-02-27-526",
+  "date": "2027-02-27",
+  "start": "15:00",
+  "end": "16:00",
+  "title": "Garner Readers' Recs (ages 18+)",
+  "endDate": "",
+  "host": "Wake County Libraries",
+  "hostType": "Library",
+  "location": "Southeast Regional Library, Garner",
+  "city": "Garner",
+  "county": "Wake",
+  "space": "Library",
+  "types": [
+   "Special Event"
+  ],
+  "url": "https://www.wake.gov/events/garner-readers-recs-ages-18-7",
+  "notes": "ages 18+",
+  "description": "Adult readers' group sharing book recommendations."
+ },
+ {
+  "id": "2027-02-27-527",
+  "date": "2027-02-27",
+  "start": "17:00",
+  "end": "",
+  "title": "Quails from the Crypt Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-27/quails-crypt-book-club",
+  "notes": "end time not stated",
+  "description": "Book club exploring dark and sinister literature including gothic, weird and dark fantasy."
+ },
+ {
+  "id": "2027-02-28-528",
+  "date": "2027-02-28",
+  "start": "14:00",
+  "end": "",
+  "title": "North Carolina Poetry Society February Reading",
+  "endDate": "",
+  "host": "McIntyre's Books",
+  "hostType": "Bookstore",
+  "location": "McIntyre's Books, 220 Market St, Pittsboro (Fearrington Village)",
+  "city": "Pittsboro",
+  "county": "Chatham",
+  "space": "Bookstore",
+  "types": [
+   "Poetry"
+  ],
+  "url": "https://mcintyresbooks.com/event/2027-02-28/north-carolina-poetry-society-february-reading",
+  "notes": "end time not stated",
+  "description": "Monthly NC Poetry Society reading featuring Charlotte poet Patricia Ann Joslin."
+ },
+ {
+  "id": "2027-02-28-529",
+  "date": "2027-02-28",
+  "start": "16:00",
+  "end": "",
+  "title": "QRB Book Club",
+  "endDate": "",
+  "host": "Quail Ridge Books",
+  "hostType": "Bookstore",
+  "location": "Quail Ridge Books, 4209-100 Lassiter Mill Rd, Raleigh",
+  "city": "Raleigh",
+  "county": "Wake",
+  "space": "Bookstore",
+  "types": [
+   "Book Club"
+  ],
+  "url": "https://quailridgebooks.com/event/2027-02-28/qrb-book-club",
+  "notes": "end time not stated",
+  "description": "Store-run book club discussing a current popular fiction or nonfiction title on the last Sunday."
  }
 ];
