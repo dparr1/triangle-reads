@@ -1,0 +1,15 @@
+category,kind,name,system_or_owner,town,county,address,website,notes,lat,lon
+Bookstore,Chain bookstore,Barnes & Noble (Brier Creek Commons),Barnes & Noble,Raleigh,Wake,"8431 Brier Creek Parkway, Raleigh, NC 27617",https://stores.barnesandnoble.com/store/2171,,,
+Bookstore,Chain bookstore,Barnes & Noble (Crabtree Mall),Barnes & Noble,Raleigh,Wake,"4325 Glenwood Ave, Raleigh, NC 27612",https://stores.barnesandnoble.com/store/1990,"Coordinates are Crabtree Valley Mall's (Wikipedia), approximate",35.84,-78.68
+Bookstore,Chain bookstore,Barnes & Noble (Village District),Barnes & Noble,Raleigh,Wake,"436 Daniels St Suite A0107, Raleigh, NC 27605",https://stores.barnesandnoble.com/store/3403,,,
+Bookstore,Chain bookstore,Barnes & Noble (Triangle Town Center),Barnes & Noble,Raleigh,Wake,"5959 Triangle Town Blvd Unit 2107, Raleigh, NC 27616",https://stores.barnesandnoble.com/store/2126,,,
+Bookstore,Chain bookstore,Barnes & Noble (Cary),Barnes & Noble,Cary,Wake,"1311 Kildaire Farm Rd, Cary, NC 27511",https://stores.barnesandnoble.com/store/3431,,,
+Bookstore,Chain bookstore,Barnes & Noble (Knightdale),Barnes & Noble,Knightdale,Wake,"Knightdale Market Place, 1012 Shoppes at Midway Drive, Knightdale, NC 27545",https://stores.barnesandnoble.com/store/3603,,,
+Bookstore,Chain bookstore,Barnes & Noble (The Streets at Southpoint),Barnes & Noble,Durham,Durham,"8030 Renaissance Parkway Suite 855, Durham, NC 27713",https://stores.barnesandnoble.com/store/2109,,,
+Bookstore,Chain bookstore,Barnes & Noble (New Hope Commons),Barnes & Noble,Durham,Durham,"5400 New Hope Commons, Durham, NC 27707",https://stores.barnesandnoble.com/store/2631,,,
+Bookstore,Chain bookstore,Barnes & Noble (Chapel Hill),Barnes & Noble,Chapel Hill,Orange,"University Place, 201 S Estes Dr #200A, Chapel Hill, NC 27514",https://stores.barnesandnoble.com/store/3596,,,
+Library,Public library,Southern Branch Library (Carrboro),Orange County Public Library,Carrboro,Orange,"203 S Greensboro St, Carrboro, NC 27510",https://orangecountync.gov/1152/Locations-Hours,In the Drakeford Library Complex; entrance on Roberson St,,
+Other Venue,Museum,North Carolina Museum of Art,State of North Carolina (DNCR),Raleigh,Wake,"2110 Blue Ridge Road, Raleigh, NC 27607",https://ncartmuseum.org/,Galleries Wed-Sun 10-5; park open daily,35.81019,-78.70289
+Other Venue,Museum,North Carolina Museum of History,State of North Carolina (DNCR),Raleigh,Wake,"5 E Edenton St, Raleigh, NC 27601",https://www.ncmuseumofhistory.org/,Building temporarily closed for renovation (no reopening date); virtual programs continue,35.781523,-78.638487
+Other Venue,Arts venue,NorthStar Church of the Arts,NorthStar Church of the Arts,Durham,Durham,"220 W Geer St, Durham, NC 27701",https://www.northstardurham.com/,Arts and community space in a former church,,
+Other Venue,Community space,The Wright Village,The Wright Village,Raleigh,Wake,"315 Hubert St, Suite 2, Raleigh, NC 27603",https://thewrightvillage.com/,"Coworking/business hub; some events at The Wright Note Cafe, 399 Hubert St (Vendry lists 420 Hubert St)",,

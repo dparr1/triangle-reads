@@ -10,7 +10,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Map · Triangle Reads</title>
-  <meta name="description" content="Map of libraries and bookstores across Wake, Durham, Orange and Chatham counties.">
+  <meta name="description" content="Map of libraries, bookstores and other book venues across Wake, Durham, Orange and Chatham counties.">
   <link rel="icon" href="img/favicon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -46,16 +46,17 @@
           <label>
             <span class="label">Space</span>
             <select id="space">
-              <option value="">Libraries and bookstores</option>
+              <option value="">All places</option>
               <option value="Library">Libraries</option>
               <option value="Bookstore">Bookstores</option>
+              <option value="Other Venue">Other venues</option>
             </select>
           </label>
         </div>
       </div>
       <div class="status-row">
         <p id="count" class="count" aria-live="polite"></p>
-        <span class="legend"><span class="swatch lib"></span> Library <span class="swatch shop"></span> Bookstore</span>
+        <span class="legend"><span class="swatch lib"></span> Library <span class="swatch shop"></span> Bookstore <span class="swatch other"></span> Other venue</span>
       </div>
     </section>
 

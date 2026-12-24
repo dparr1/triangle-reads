@@ -35,7 +35,9 @@
   }).addTo(map);
 
   const css = getComputedStyle(document.documentElement);
-  const color = (v) => css.getPropertyValue(v.category === "Library" ? "--t-club" : "--t-author").trim();
+  const SWATCH = { Library: "lib", Bookstore: "shop" };
+  const VAR = { Library: "--t-club", Bookstore: "--t-author" };
+  const color = (v) => css.getPropertyValue(VAR[v.category] || "--t-poetry").trim();
 
   function popup(v) {
     const where = v.address || [v.town, v.county && `${v.county} County`].filter(Boolean).join(", ");
@@ -76,7 +78,7 @@
     $("count").textContent = `${shown.length} place${shown.length === 1 ? "" : "s"}`;
     $("place-list").innerHTML = shown.length
       ? shown.map((v) => `<li><button type="button" class="place-item" data-name="${esc(v.name)}">
-          <span class="swatch ${v.category === "Library" ? "lib" : "shop"}"></span>
+          <span class="swatch ${SWATCH[v.category] || "other"}"></span>
           <span><strong>${esc(v.name)}</strong><small>${esc(v.town || v.county + " County")}${v.count ? ` · ${v.count} upcoming` : ""}</small></span>
         </button></li>`).join("")
       : `<li class="empty">No places match.</li>`;
